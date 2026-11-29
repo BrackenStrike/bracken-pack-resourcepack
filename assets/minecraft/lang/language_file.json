@@ -1,910 +1,892 @@
 {
-    # The Bracken Pack Language File
-    # Translator: 
-    # Datapack version: v124
-    
-    #
-    #
-    #
-    
-    # Dimensions and pax portal #
-    #   #
-    
-        # Dimensions #
-        #   #
-            "Pax": "",
-            "The Faewild": "",
-            "Overworld": "",
-            "The Underdark": "",
-            "The Nether": "",
-            "Sanctum": "",
-            "Void": "",
-            "The End": "",
-            "Dormis": "",
-            "Glacium": "",
-            "Omnidrome": "",
-            "Panacea": "",
-            "The Brine": "",
-            "Varskspace": "",
-        
-        # Crossing #
-        #   #
-            "You are approaching a border between dimensions for the first time.": "",
-            "Look into the top surface of an activated conduit to arrive in the Overworld!": "",
-            "Look into the top surface of an activated conduit to arrive in the Brine!": "",
-            "Venture deeper and you will arrive in the Faewild!": "",
-            "Venture deeper and you will arrive in the Overworld!": "",
-            "Venture deeper and you will arrive in the Underdark!": "",
-            "Venture deeper and you will arrive in the Nether!": "",
-            "Venture deeper and you will arrive in Sanctum!": "",
-            "Venture deeper and you will arrive in the Void!": "",
-    
-            "Venture higher and you will arrive in Pax!": "",
-            "Venture higher and you will arrive in the Faewild!": "",
-            "Venture higher and you will arrive in the Overworld!": "",
-            "Venture higher and you will arrive in the Underdark!": "",
-            "Venture higher and you will arrive in the Nether!": "", 
-    
-            "Dormis travel loading...": "",
-            "A cage in Dormis has been loaded...": "",
-            "§a§k ashfdjkl §r§a[_MAIN_] OMNIDROME SPAWN LOADED §kashfdjkl": "",
-            "Brine travel loading...": "",
-    
-        # Portal keys #
-        #   #
-            "Unlocks a door to somewhere...": "",
-    
-            "Overworld Portal Key": "",
-            "Panacea Portal Key": "",
-            "Brine Portal Key": "",
-            "Dormis Portal Key": "",
-            "End Portal Key": "",
-            "Faewild Portal Key": "",
-            "Glacium Portal Key": "",
-            "Nether Portal Key": "",
-            "Omnidrome Portal Key": "",
-            "Pax Portal Key": "",
-            "Sanctum Portal Key": "",
-            "Underdark Portal Key": "",
-            "Void Portal Key": "",
-            "Varskspace Portal Key": "",
-    
-        # Pax portal #
-        #   #
-            "The portal has been activated.": "",
-            "The portal has been deactivated.": "",
-    
-    # Advancements #
-    #   #
-    
-        # Pax #
-        #   #
-            "Pax Aeterna": "",
-            "Ascend further to the Pax dimension":"",
+    "§2__comment_0001": "§c The Bracken Pack Language File",
+    "§2__comment_0002": "§c Translator:",
+    "§2__comment_0003": "§c Datapack version: v124",
 
-            "Eternal Walker": "",
-            "Visit all Pax biomes":"",
+"§2__comment_0007": "§c # Dimensions #",
+    "Pax": "",
+    "The Faewild": "",
+    "the Faewild": "",
+    "Faewild": "",
+    "Overworld": "",
+    "The Underdark": "",
+    "the Underdark": "",
+    "Underdark": "",
+    "The Nether": "",
+    "the Nether": "",
+    "Nether": "",
+    "Sanctum": "",
+    "Void": "",
+    "The End": "",
+    "the End": "",
+    "End": "",
+    "Dormis": "",
+    "Glacium": "",
+    "Omnidrome": "",
+    "Panacea": "",
+    "The Brine": "",
+    "the Brine": "",
+    "Brine": "",
+    "Varskspace": "",
 
-            "Season of Harvest": "",
-            "Enter the autumn idyll biome":"",
-
-            "Season of Respite": "",
-            "Enter the cloud canopy biome":"",
-
-            "I think. I am.": "",
-            "Visit the double trees":"",
-
-            "Pax": "",
-            "Realm of Peace":"",
-
-            "Season of Burgeoning": "",
-            "Enter the sky garden biome":"",
-
-            "Separate Ways": "",
-            "Find the Pax gateway":"",
-
-            "Season of Renaissance": "",
-            "Enter the petal grove biome":"",
-
-            "Place of Former Dreaming": "",
-            "Enter the cenotaph biome":"",
+"§2__comment_0008": "§c # Species #",
+    "Automech": "",
+    "Dweller": "",
+    "Enderling": "",
+    "Faefolk": "",
+    "Frostkin": "",
+    "Human": "",
+    "Hunter": "",
+    "Nereid": "",
+    "Netherkin": "",
+    "Outlander": "",
+    "Realmkeeper": "",
+    "Villain": "",
     
-        # The Faewild #
-        #   #
+
+"§2__comment_0009": "§g#################################",
+"§2__comment_0010": "§g # Advancements #",
+"§2__comment_0011": "§g#################################",
+    
+    "§2__comment_0012": "§c ### Other ###",
+
+        "§2__comment_0013": "§c bri",
+            "Out of the Blue, Into the Black": "",
+            "Stare at or stand on the top surface of an activated conduit. Enter the Brine": "",
+        "§2__comment_0014": "§c fae",
             "Castles in the Sky": "",
             "Climb up to the Faewild": "",
-
-            "Elsewhere Wanderer": "",
-            "Visit all Faewild biomes": "",
-
-            "Cloud-Capp'd Towers": "",
-            "Journey to the fae castle": "",
-            
-            "More than Kin, Less than Kind": "",
-            "Enter the clandestine castlegrounds biome": "",
-
-            "Buys No Better Treasure": "",
-            "Obtain raw copper in the Faewild": "",
-    
-            "Shadow of a Dream": "",
-            "Enter the darkthunder thicket biome": "",
-    
-            "Past is Prologue": "",
-            "Enter the dreamfall dells biome": "",
-    
-            "O Brave New World!": "",
-
-            "Fling Away Ambition": "",
-            "Find a forbidden object": "",
-
-            "Nothing Will Come of Nothing": "",
-            "Anger the Fae Emperor again": "",
-    
-            "Worst of Nightmares": "",
-            "Vanquish a knightmare": "",
-    
-            "Smooth Runs the Water": "",
-            "Reach the fae pool": "",
-    
-            "Blind Love": "",
-            "Obtain the enchanting table from the rampion tower": "",
-
-            "Cried to Dream Again": "",
-            "Overthrow the Emperor!": "",
-
-            "In Black Ink my Love": "",
-            "Destroy one of the four inked hearts hidden in the castle. Collect the fragment as a souvenir": "",
-
-            "Copper Craft": "",
-            "Craft a copper sword in the Faewild": "",
-    
-            "All the World's a Stage": "",
-            "Visit the fae theatre": "",
-    
-            "Good and Ill Together": "",
-            "Discover the fae village": "",
-    
-        # Overworld #
-        #   #
-    
-        # The Underdark #
-        #   #
-            "Diggy Diggy Hole": "",
-            "Dig down to the Underdark": "",
-    
-            "Expert Spelunker": "",
-            "Visit every Underdark biome": "",
-
-            "It was me, Diorite!": "",
-            "Enter the diorite sea biome": "",
-
-            "Way Down We Go": "",
-            "Dig even deeper. See if anything looks familiar": "",
-
-            "600 Calories": "",
-            "Throw an item near Smeglin": "",
-    
-            "Crystal Clear": "",
-            "Enter the crystal caves biome": "",
-    
-            "Erased from Infamy": "",
-            "Approach the talking obsidian cube. What could go wrong?": "",
-    
-            "A world beneath": "",
-    
-            "Swept Away": "",
-            "Enter the eroded basin biome": "",
-    
-            "Humongous Fungus Among Us": "",
-            "Enter the ruby fungi forest biome": "",
-    
-            "Heavier Than Air": "",
-            "Walk into a toxic gas cloud": "",
-    
-            "Sedimentary My Dear Watson": "",
-            "Enter the titan dripstone cavern biome": "",
-    
-            "What? Why?": "",
-            "Find a lost miner. Then punch them for some reason": "",
-    
-            "Why Twice?": "",
-            "Discover the twice abandoned mineshaft": "",
-    
-            "A Long Way from Pax": "",
-            "Get the Paxmaker Sword": "",
-    
-            "Sunken Landmass": "",
-            "Enter the petrified forest biome": "",
-    
-            "Mitosis Madness": "",
-            "Slay a creature infected with polyfolus. Watch out for if it duplicates! ": "",
-    
-            "Crunch!": "",
-            "Get bit by a shellbreaker spider": "",
-    
-            "Willess Thing": "",
-            "Destroy Unsung": "",
-    
-            "Wrong Way Wagon": "",
-            "Loot an ensnared wagon deep within a spider's nest": "",
-    
-        # The Nether #
-        #   #
-    
-        # Sanctum #
-        #   #
+        "§2__comment_0015": "§c gla",
+            "Snowfall": "",
+            "Survive standing on an activated beacon. Crash through to Glacium": "",
+        "§2__comment_0016": "§c pan",
+            "Primordial Paradise": "",
+            "Get close to a creeper whilst wearing a creeper head. Arrive in Panacea": "",
+        "§2__comment_0017": "§c root",
+            "A Sincere Thanks.": "",
+            "Thanks for downloading the BrackenPack. Have fun!": "",
+        "§2__comment_0018": "§c san",
             "An Antique Land": "",
-            "Dig below the Nether": "",
-    
-            "Ruination Initiation": "",
-            "Awaken the program with an eye of ender ": "",
-    
-            "Vitrified Lands": "",
-            "Enter the dark soot dunes biome": "",
-            
-            "A mostly abandoned dimension": "",
-    
-            "Ruination Termination": "",
-            "Defeat the program before it's too late": "",
-    
-            "Unseen Threat": "",
-            "Get ambushed by an invisible marauder": "",
-    
-            "Heavy Metal": "",
-            "Find netherite loot in Sanctum": "",
-    
-            "You Shouldn't Be Here ": "",
-            "Enter the Sanctum as an Outlander": "",
-    
-            "Don't Blink": "",
-            "Slay a proto-Golem": "",
-    
-            "Ruination Validation": "",
-            "Feed xp to the program until it can be free": "",
-    
-            "This is Not a Place of Honor": "",
-            "Enter the tunnels beneath the dark dunes vault and walk into complete darkness": "",
-    
-            "Otherworldly Waypoint": "",
-            "Descend into the voidship harbor biome": "",
-
-            "Accomplished Archaeologist": "",
-            "Visit all Sanctum biomes": "",
-
-            "Nature is Healing": "",
-            "Use bone meal in Sanctum": "",
-
-            "Gentle Giant": "",
-            "Ride a paraceratherium": "",
-
-            "Crazy Compass": "",
-            "Break an unruly compass with your teeth": "",
-
-            "I'm Vengeance": "",
-            "Obtain the Nightfall elytra": "",
-
-            "Life Finds a Way": "",
-            "Find and consume tropical fish": "",
-
-            "Again? Alright, I guess.": "",
-            "Place an end crystal in the Sanctum and sprint nearby to enter the Omnidrome (again)": "",
-
-            "Dust Bowl": "",
-            "Experience a dust storm in Sanctum": "",
-
-            "Anomalocarriage": "",
-            "Find a voidship mini hanger": "",
-
-            "Varskstorm": "",
-            "Break a copper compass during rain or stormy weather": "",
-    
-        # Void #
-        #   #
+            "Break bedrock and fall below the Nether. Welcome to Sanctum": "",
+        "§2__comment_0019": "§c und",
+            "Diggy Diggy Hole": "",
+            "Break Bedrock. Fall down into the Underdark": "",
+        "§2__comment_0020": "§c var",
+            "Cherenkovicious": "",
+            "Get struck by Varsk lightning. Arrive somewhere else???": "",
+        "§2__comment_0021": "§c voi",
             "Nothing here.": "",
-            "Slip beneath worlds. Forget what you see there.": "",
-    
-        # The End #
-        #   #
-    
-        # Dormis #
-        #   #        
-            "Interdimensional Criminal": "",
-            "Get sent to Dormis. You monster.": "",
+            "Slip beneath worlds. Forget what you see there": "",
 
+    "§2__comment_0022": "§c ### Dormis ###",
+
+        "§2__comment_0023": "§c all_biomes",
             "Prison Tour": "",
             "Visit all Dormis biomes": "",
-
+        "§2__comment_0024": "§c cage",
             "Another Inmate": "",
             "Find another suspended cage. Free the prisoner inside if you want.": "",
-
+        "§2__comment_0025": "§c courtyard",
             "An Awful Lot of an Allotted Lot": "",
             "Find the Thrall's courtyard": "",
-            
+        "§2__comment_0026": "§c enter_dormis",
             "The Prison Dimension": "",
-
+        "§2__comment_0027": "§c kill",
             "Tactical Retreat": "",
             "Defeat the Thrall": "",
-
+        "§2__comment_0028": "§c slate",
             "Translate the Slate": "",
             "Unearth a giant slate": "",
-
+        "§2__comment_0029": "§c spare",
             "Name Game": "",
             "Rename the Thrall to his true name": "",
-
+        "§2__comment_0030": "§c thrall",
             "Thrall of Fame": "",
             "Challenge the burning Thrall at the center of the courtyard": "",
-
+        "§2__comment_0031": "§c varsk",
             "Bailed Out": "",
             "Escape from Dormis to Varskspace": "",
-
+        "§2__comment_0032": "§c void",
             "Prison Break!": "",
             "Get to the bottom of Dormis and escape to the Void": "",
-
+        "§2__comment_0033": "§c white",
             "Deep Wisdom": "",
             "Enter the ramothium biome": "",
-
+        "§2__comment_0034": "§c yellow",
             "Flare Warning": "",
             "Enter the bezerium biome": "",
 
-            
-    
-        # Glacium #
-        #   #
-            "Netherbane Warrior": "",
-            "Collect and wear all pieces of Glacium armor": "",
-    
-            "Go with the floe": "",
-            "Ride a boat in the glacial mass biome": "",
-    
-            "Bring winter clothes": "",
-    
-            "Middle-Era Watchtower": "",
-            "Get mining fatigue from a frozen watchtower": "",
-    
-            "Vestige of Vanity": "",
-            "Destroy the frozen heart at the top of the watchtower. Collect the fragment as a souvenir": "",
-    
-            "Yee Haw!": "",
-            "Ride a stray steed": "",
-    
-            "Strike Low": "",
-            "Slay the lower half of the Viceroy with a sword": "",
-    
-            "Aim High": "",
-            "Slay the upper half of the Viceroy with a bow": "",
-    
-            "Fight of the Valkyries": "",
-            "Get on the giant snowflake and defeat Gvenhildir": "",
-    
-            "Off Duty": "",
-            "Find a snowman in Glacium and remove their mask": "",
-    
-            "Meltdown!": "",
-            "Approach the frozen throne to awaken the Viceroy from their slumber": "",
-    
-            "Wither Water": "",
-            "Submerge yourself into the chilly Glacium waters": "",
-    
-            "Glass Cannon": "",
-            "Find a frost weapon": "",
-    
-            "Snowfall": "",
-            "Survive standing on an activated beacon. Crash through to Glacium.": "",
+    "§2__comment_0035": "§c ### Glacium ###",
 
+        "§2__comment_0036": "§c all_biomes",
             "Unbreakable Expeditionist": "",
             "Visit all Glacium biomes": "",
-
+        "§2__comment_0037": "§c armor",
+            "Netherbane Warrior": "",
+            "Collect and wear all pieces of Glacium armor": "",
+        "§2__comment_0038": "§c boat",
+            "Go with the floe": "",
+            "Ride a boat in the glacial mass biome": "",
+        "§2__comment_0039": "§c cryolith",
             "Frozen Tears": "",
             "Obtain cryolith in Glacium": "",
-
+        "§2__comment_0040": "§c enter_glacium",
+            "Bring winter clothes": "",
+        "§2__comment_0041": "§c fatigue",
+            "Middle-Era Watchtower": "",
+            "Visit a frozen watchtower": "",
+        "§2__comment_0042": "§c heart",
+            "Vestige of Vanity": "",
+            "Destroy the frozen heart at the top of the watchtower. Collect the fragment as a souvenir": "",
+        "§2__comment_0043": "§c horse",
+            "Yee Haw!": "",
+            "Ride a stray steed": "",
+        "§2__comment_0044": "§c kill1",
+            "Strike Low": "",
+            "Slay the lower half of the Viceroy with a sword": "",
+        "§2__comment_0045": "§c kill2",
+            "Aim High": "",
+            "Slay the upper half of the Viceroy with a bow": "",
+        "§2__comment_0046": "§c leggings",
             "Cryolith Craft": "",
             "Craft cryolith leggings in Glacium": "",
-
+        "§2__comment_0047": "§c rain",
             "Polar Vortex": "",
             "Experience a blizzard in Glacium": "",
-
+        "§2__comment_0048": "§c spite",
             "Best Served Cold": "",
             "Use a frost spite item upon death": "",
-    
-    
-    
-        # Omnidrome #
-        #   #
-            "Synthwave Symphony": "",
-            "Place an end crystal in sanctum and sprint nearby to enter the Omnidrome": "",
+        "§2__comment_0049": "§c valkyrie",
+            "Fight of the Valkyries": "",
+            "Get on the giant snowflake and defeat Gvenhildir": "",
+        "§2__comment_0050": "§c village",
+            "Off Duty": "",
+            "Find a snowman in Glacium and remove their mask": "",
+        "§2__comment_0051": "§c wake",
+            "Meltdown!": "",
+            "Approach the frozen throne to awaken the Viceroy from their slumber": "",
+        "§2__comment_0052": "§c water",
+            "Wither Water": "",
+            "Submerge yourself into the chilly Glacium waters": "",
+        "§2__comment_0053": "§c weapon",
+            "Glass Cannon": "",
+            "Find a frost weapon": "",
 
+    "§2__comment_0054": "§c ### Omnidrome ###",
+
+        "§2__comment_0055": "§c all_biomes",
             "Adept Researcher": "",
             "Visit all Omnidrome biomes": "",
-
+        "§2__comment_0056": "§c boss",
             "Rogue Navigator": "",
             "Examine the Disruptor": "",
-
+        "§2__comment_0057": "§c chaos_biome",
             "Storage Settings": "",
             "Enter the archivistory biome": "",
-
+        "§2__comment_0058": "§c enter_omnidrome",
             "Realm of the false Mods": "",
-
+        "§2__comment_0059": "§c fabricylum",
             "Vaporous Waves": "",
             "Enter the fabricylum biome": "",
-
+        "§2__comment_0060": "§c kill_boss",
             "Induced Apoptosis": "",
             "End the Disruptor's rebellion": "",
-
+        "§2__comment_0061": "§c leave",
             "Round Trip": "",
             "Sprint inside an end crystal to travel between Omnidrome and Sanctum": "",
-
-            "Powledge is Knower": "",
-            "Visit an Omnidrome library": "",
-
+        "§2__comment_0062": "§c library_loot",
             "Book Thief": "",
             "Find the hidden library loot": "",
-
+        "§2__comment_0063": "§c library",
+            "Powledge is Knower": "",
+            "Visit an Omnidrome library": "",
+        "§2__comment_0064": "§c living_palace",
             "Cyborg Bug Barge": "",
             "Inspect the living palace": "",
-
+        "§2__comment_0065": "§c return",
             "Welcome Guest": "",
             "Enter the Omnidrome as an Automech": "",
-
+        "§2__comment_0066": "§c stan_biome",
             "Under Construction": "",
             "Enter the stanterion biome": "",
-
+        "§2__comment_0067": "§c trigger",
             "Omni-Powers": "",
             "Type /trigger OMNI.COMMAND": "",
-
+        "§2__comment_0068": "§c tube",
             "Test Tube": "",
             "Enter a creature containment tube": "",
-    
-        # Panacea #
-        #   #
-            "Primordial Paradise": "",
-            "Get close to a creeper whilst wearing a creeper head": "",
-    
-            "The old world": "",
-    
+
+    "§2__comment_0069": "§c ### Panacea ###",
+
+        "§2__comment_0070": "§c all_biomes",
+            "Dauntless Survivalist":"",
+            "Visit all Panacea biomes":"",
+        "§2__comment_0071": "§c breadfruit",
             "Second Breakfast": "",
             "Consume lembas breadfruit": "",
-    
+        "§2__comment_0072": "§c coal",
             "Carboniferous!": "",
             "Obtain coal in Panacea": "",
-    
+        "§2__comment_0073": "§c condembed",
             "Ashes and Dust": "",
             "Enter the condemned taiga biome": "",
-    
-            "Very Crafty!": "",
-            "Use a chlorocrafter": "",
-    
+        "§2__comment_0074": "§c creeper",
             "Agents of Bedlam": "",
             "Explore the creeper dominion biome": "",
-    
-            "All Mortal Greatness...": "",
-            "Find the mortal cull": "",
-    
+        "§2__comment_0075": "§c enter_panacea",
+            "The old world": "",
+        "§2__comment_0076": "§c fang",
             "The Tooth Hurts!": "",
             "Fight with a Gothrum Fang": "",
-    
+        "§2__comment_0077": "§c finalform",
             "Hunt a Legend": "",
-            "Destroy the ancient Sporangium": "",
-    
+            "Destroy the ancient Sporangium":"",
+        "§2__comment_0078": "§c flesh",
             "This is Madness!": "",
             "Consume yakitubba hide. Go berserk!": "",
-    
+        "§2__comment_0079": "§c gastor",
             "Gastor Blast!": "",
             "Make a leaf cacoon with a perrterror gastor": "",
-    
+        "§2__comment_0080": "§c green",
             "Symbiosis": "",
             "Collect and wear all pieces of vitality armor": "",
-    
+        "§2__comment_0081": "§c helmet",
+            "Verdant Craft":"",
+            "Craft a verdant helmet in Panacea":"",
+        "§2__comment_0082": "§c horn",
             "Calling all Creepers!": "",
             "Use a Creeper Horn": "",
-    
+        "§2__comment_0083": "§c pyramid",
             "Another Anomaly": "",
             "Enter the creeper pyramid": "",
-    
+        "§2__comment_0084": "§c quicksand",
             "A Sinking Feeling!": "",
             "Step on quicksand": "",
-    
+        "§2__comment_0085": "§c rain",
             "Rain of Terror": "",
-            "Expereince rainfall in Panacea": "",
-    
+            "Experience rainfall in Panacea": "",
+        "§2__comment_0086": "§c sporangium",
             "Sleeping Giant": "",
             "Awaken the Sporangium from its dormant state": "",
-    
+        "§2__comment_0087": "§c spore",
             "Keeping Spore": "",
             "Obtain a panaspore": "",
-    
+        "§2__comment_0088": "§c tree",
             "A Giving Tree": "",
             "Investigate the tetra tree": "",
 
-            "Dauntless Survivalist": "",
-            "Visit all Panacea biomes": "",
+    "§2__comment_0089": "§c ### Pax ###",
 
-            "Verdant Craft": "",
-            "Craft a verdant helmet in Panacea": "",
-    
-        # The Brine #
-        #   #
-            "Out of the Blue, Into the Black": "",
-            "Swim to the bottom of a whilrpool and enter the Brine": "",
-    
+        "§2__comment_0090": "§c all_biomes",
+            "Eternal Walker": "",
+            "Visit all Pax biomes": "",
+        "§2__comment_0091": "§c autumn_biome",
+            "Season of Harvest": "",
+            "Enter the autumn idyll biome": "",
+        "§2__comment_0092": "§c cloud_biome",
+            "Season of Respite": "",
+            "Enter the cloud canopy biome": "",
+        "§2__comment_0093": "§c dor",
+            "Interdimensional Criminal": "",
+            "Get sent to Dormis. You monster.": "",
+        "§2__comment_0094": "§c double_tree",
+            "I think. I am.": "",
+            "Visit the double trees": "",
+        "§2__comment_0095": "§c enter_pax",
+            "Realm of peace": "",
+        "§2__comment_0096": "§c garden_biome",
+            "Season of Burgeoning": "",
+            "Enter the sky garden biome": "",
+        "§2__comment_0097": "§c pax_portal",
+            "Separate Ways": "",
+            "Find the Pax gateway": "",
+        "§2__comment_0098": "§c petal_biome",
+            "Season of Renaissance": "",
+            "Enter the petal grove biome": "",
+        "§2__comment_0099": "§c sword_biome",
+            "Place of Former Dreaming": "",
+            "Enter the cenotaph biome": "",
+
+    "§2__comment_0100": "§c ### Sanctum ###",
+
+        "§2__comment_0101": "§c all_biomes",
+            "Accomplished Archaeologist": "",
+            "Visit all Sanctum biomes": "",
+        "§2__comment_0102": "§c bonemeal",
+            "Nature is Healing": "",
+            "Use bone meal in Sanctum": "",
+        "§2__comment_0103": "§c boss",
+            "Ruination Initiation": "",
+            "Awaken the program with an eye of ender ": "",
+        "§2__comment_0104": "§c camel",
+            "Gentle Giant": "",
+            "Ride a paraceratherium": "",
+        "§2__comment_0105": "§c compass",
+            "Crazy Compass": "",
+            "Break an unruly compass with your teeth": "",
+        "§2__comment_0106": "§c dune_biome",
+            "Vitrified Lands": "",
+            "Enter the dark soot dunes biome": "",
+        "§2__comment_0107": "§c elytra",
+            "I'm Vengeance": "",
+            "Obtain the Nightfall elytra": "",
+        "§2__comment_0108": "§c enter_sanctum",
+            "A mostly abandoned dimension": "",
+        "§2__comment_0109": "§c fish",
+            "Life Finds a Way": "",
+            "Find and consume tropical fish": "",
+        "§2__comment_0110": "§c kill_boss",
+            "Ruination Termination": "",
+            "Defeat the program before it's too late": "",
+        "§2__comment_0111": "§c maurader",
+            "Unseen Threat": "",
+            "Get ambushed by an invisible marauder": "",
+        "§2__comment_0112": "§c netherite",
+            "Heavy Metal": "",
+            "Find netherite loot in Sanctum": "",
+        "§2__comment_0113": "§c omn",
+            "Again? Alright, I guess.": "",
+            "Place an end crystal in the Sanctum and sprint nearby to enter the Omnidrome (again)": "",
+        "§2__comment_0114": "§c outlander",
+            "You Shouldn't Be Here ": "",
+            "Enter the Sanctum as an Outlander": "",
+        "§2__comment_0115": "§c portal",
+            "One Way Portal": "",
+            "Jump in the omni-portal and forever shatter the barrier between Sanctum and Omnidrome": "",
+        "§2__comment_0116": "§c proto",
+            "Don't Blink": "",
+            "Slay a proto-Golem": "",
+        "§2__comment_0117": "§c rain",
+            "Dust Bowl": "",
+            "Experience a dust storm in Sanctum": "",
+        "§2__comment_0118": "§c save_boss",
+            "Ruination Validation": "",
+            "Feed xp to the program until it can be free": "",
+        "§2__comment_0119": "§c ship",
+            "Anomalocarriage": "",
+            "Find a voidship mini hanger": "",
+        "§2__comment_0120": "§c thunderstruck",
+            "Varskstorm": "",
+            "Break a copper compass during rain or stormy weather": "",
+        "§2__comment_0121": "§c vault",
+            "This is Not a Place of Honor": "",
+            "Enter the tunnels beneath the dark dunes vault and walk into complete darkness": "",
+        "§2__comment_0122": "§c voidship",
+            "Otherworldly Waypoint": "",
+            "Descend into the voidship harbor biome": "",
+
+    "§2__comment_0123": "§c ### The Brine ###",
+
+        "§2__comment_0124": "§c all_biomes",
+            "Strong-hearted Voyager": "",
+            "Visit all Brine biomes": "",
+        "§2__comment_0125": "§c blackwater",
             "Advanced Darkness": "",
             "Enter the blackwater depths biome": "",
-    
+        "§2__comment_0126": "§c city",
+            "Never Again.": "",
+            "Visit the deluge city": "",
+        "§2__comment_0127": "§c enter_the_brine",
             "The outermost realm": "",
-    
+        "§2__comment_0128": "§c eternity",
             "Time in a Bottle": "",
             "Obtain essence of eternity": "",
-    
+        "§2__comment_0129": "§c gavsakka",
             "Protector's Fabrication": "",
             "Slay a Gavsakka": "",
-    
+        "§2__comment_0130": "§c indigo",
+            "Darkness": "",
+            "Enter the indigo median biome": "",
+        "§2__comment_0131": "§c infinity",
+            "Ad Infinitum": "",
+            "Obtain essence of infinity": "",
+        "§2__comment_0132": "§c kraken",
+            "Release the Kraken!": "",
+            "Free the Kraken at the center of the city": "",
+        "§2__comment_0133": "§c lustra",
+            "Pearl of High Value": "",
+            "Obtain a lustra pearl from a giant clam or deluge city": "",
+        "§2__comment_0134": "§c pirate",
             "Tell No Tales": "",
             "Board a pirate ship and Defeat the pirate captain!": "",
-    
+        "§2__comment_0135": "§c rain",
+            "Effective Rainfall": "",
+            "Experience potion rain in the Brine": "",
+        "§2__comment_0136": "§c revered",
             "Land of the Protector": "",
             "Enter the revered waters biome": "",
-    
+        "§2__comment_0137": "§c shovel",
+            "Lustra Craft": "",
+            "Craft a lustra shovel in the Brine": "",
+        "§2__comment_0138": "§c slay",
+            "Kraken-Lackin": "",
+            "Slay the Kraken": "",
+        "§2__comment_0139": "§c station",
             "Burning Dispassion": "",
-            "Destroy the burning heart at the center of the station. Collect the fragment as a souvenir.": "",
-    
+            "Destroy the burning heart at the center of the station. Collect the fragment as a souvenir": "",
+        "§2__comment_0140": "§c weakness",
             "Keeping the Peace": "",
             "Approach a Realmkeeper station": "",
-    
+        "§2__comment_0141": "§c worm",
             "Yikes!": "",
             "Get attacked by a bobbit worm": "",
 
-            "Strong-hearted Voyager": "",
-            "Visit all Brine biomes": "",
+    "§2__comment_0142": "§c ### The Faewild ###",
 
-            "Never Again.": "",
-            "Visit the deluge city": "",
+        "§2__comment_0143": "§c all_biomes",
+            "Elsewhere Wanderer": "",
+            "Visit all Faewild biomes": "",
+        "§2__comment_0144": "§c castle",
+            "Cloud-Capp'd Towers": "",
+            "Journey to the fae castle": "",
+        "§2__comment_0145": "§c castleground",
+            "More than Kin, Less than Kind": "",
+            "Enter the clandestine castlegrounds biome": "",
+        "§2__comment_0146": "§c copper",
+            "Buys No Better Treasure": "",
+            "Obtain raw copper in the Faewild": "",
+        "§2__comment_0147": "§c darkthunder",
+            "Shadow of a Dream": "",
+            "Enter the darkthunder thicket biome": "",
+        "§2__comment_0148": "§c dells",
+            "Past is Prologue": "",
+            "Enter the dreamfall dells biome": "",
+        "§2__comment_0149": "§c emperor",
+            "Nothing Will Come of Nothing": "",
+            "Anger the Fae Emperor again": "",
+        "§2__comment_0150": "§c enter_the_faewild",
+            "O Brave New World!": "",
+        "§2__comment_0151": "§c fly_boat",
+            "Undreamed Shores": "",
+            "Ride in a flying boat": "",
+        "§2__comment_0152": "§c forbidden",
+            "Fling Away Ambition": "",
+            "Find a forbidden object": "",
+        "§2__comment_0153": "§c knight",
+            "Worst of Nightmares": "",
+            "Vanquish a knightmare": "",
+        "§2__comment_0154": "§c pax",
+            "Pax Aeterna": "",
+            "Ascend within the Faewild's clouds to enter Pax. Bring leather boots": "",
+        "§2__comment_0155": "§c pool",
+            "Smooth Runs the Water": "",
+            "Reach the fae pool": "",
+        "§2__comment_0156": "§c rampion",
+            "Blind Love": "",
+            "Obtain the enchanting table from the rampion tower": "",
+        "§2__comment_0157": "§c slay",
+            "Cried to Dream Again": "",
+            "Overthrow the Emperor!": "",
+        "§2__comment_0158": "§c station",
+            "In Black Ink my Love": "",
+            "Destroy one of the four inked hearts hidden in the castle. Collect the fragment as a souvenir.": "",
+        "§2__comment_0159": "§c sword",
+            "Copper Craft": "",
+            "Craft a copper sword in the Faewild": "",
+        "§2__comment_0160": "§c theatre",
+            "All the World's a Stage": "",
+            "Visit the fae theatre": "",
+        "§2__comment_0161": "§c village",
+            "Good and Ill Together": "",
+            "Discover the fae village": "",
+        "§2__comment_0162": "§c xp",
+            "Memory Lock'd": "",
+            "Obtain 16 bottles of experience in the Faewild": "",
 
-            "Darkness": "",
-            "Enter the indigo median biome": "",
+    "§2__comment_0163": "§c ### The Underdark ###",
 
-            "Ad Infinitum": "",
-            "Obtain essence of infinity": "",
+        "§2__comment_0164": "§c all_biomes",
+            "Expert Spelunker": "",
+            "Visit all Underdark biomes": "",
+        "§2__comment_0165": "§c cube",
+            "Erased from Infamy": "",
+            "Approach the talking obsidian cube. What could go wrong?": "",
+        "§2__comment_0166": "§c diorite_sea",
+            "It was me, Diorite!": "",
+            "Enter the diorite sea biome": "",
+        "§2__comment_0167": "§c enter_underdark",
+            "A world beneath": "",
+        "§2__comment_0168": "§c eroded_basin",
+            "Swept Away": "",
+            "Enter the eroded basin biome": "",
+        "§2__comment_0169": "§c gas",
+            "Heavier Than Air": "",
+            "Walk into a toxic gas cloud": "",
+        "§2__comment_0170": "§c lost",
+            "What? Why?": "",
+            "Find a lost miner. Then punch them for some reason": "",
+        "§2__comment_0171": "§c mineshaft",
+            "Why Twice?": "",
+            "Discover the twice abandoned mineshaft": "",
+        "§2__comment_0172": "§c nether",
+            "Way Down We Go": "",
+            "Dig even deeper. See if anything looks familiar": "",
+        "§2__comment_0173": "§c paxmaker",
+            "A Long Way from Pax": "",
+            "Get the Paxmaker Sword": "",
+        "§2__comment_0174": "§c petrified_forest",
+            "Sunken Landmass": "",
+            "Enter the petrified forest biome": "",
+        "§2__comment_0175": "§c polyfolus",
+            "Mitosis Madness": "",
+            "Slay a creature infected with polyfolus. Watch out for if it duplicates! ": "",
+        "§2__comment_0176": "§c ruby_fungi_forest",
+            "Humongous Fungus Among Us": "",
+            "Enter the ruby fungi forest biome": "",
+        "§2__comment_0177": "§c smeglin",
+            "600 Calories": "",
+            "Throw an item near Smeglin": "",
+        "§2__comment_0178": "§c titan_dripstone_cavern",
+            "Sedimentary My Dear Watson": "",
+            "Enter the titan dripstone cavern biome": "",
+        "§2__comment_0179": "§c unsung",
+            "Willess Thing": "",
+            "Destroy Unsung": "",
+        "§2__comment_0180": "§c wagon",
+            "Wrong Way Wagon": "",
+            "Loot an ensnared wagon deep within a spider's nest": "",
 
-            "Release the Kraken!": "",
-            "Free the Kraken at the center of the city": "",
+    "§2__comment_0181": "§c ### Varskspace ###",
 
-            "Pearl of High Value": "",
-            "Obtain a lustra pearl from a giant clam or deluge city": "",
-
-            "Effective Rainfall": "",
-            "Experience potion rain in the Brine": "",
-
-            "Lustra Craft": "",
-            "Craft a lustra shovel in the Brine": "",
-
-            "Kraken-Lackin'": "",
-            "Slay the Kraken": "",
-    
-        # Varskspace #
-        #   #
-            "Cherenkovicious": "",
-            "Get struck by lightning. Arrive somewhere else???": "",
-
+        "§2__comment_0182": "§c electric",
             "Friction in Motion": "",
             "Generate lightning by sprinting": "",
-
+        "§2__comment_0183": "§c enter_varskspace",
             "Travelers' realm": "",
-
+        "§2__comment_0184": "§c leave",
             "Escape Velocity": "",
             "Run too fast. Leave Varskspace.": "",
-
+        "§2__comment_0185": "§c spire",
             "Spacetime Landmark": "",
             "Find an Indicator Spire": "",
-    
-        # Other #
-        #   #
-            "A Sincere Thanks.": "",
-            "Thanks for downloading the BrackenPack. Have fun!": "",
-    
-    
-    # Custom items #
-    #   #
-    
-        # Ability books #
-        #   #
-            "You do not have enough levels to cast this spell.": "",
-            "A spell is attempted but nothing happens...": "",
-            "consumes 1 level": "",
-            "consumes 2 levels": "",
-            "consumes 3 levels": "",
-            "consumes 4 levels": "",
-            "consumes 5 levels": "",
-            "consumes 7 levels": "",
-            "consumes 10 levels": "",
-            "consumes 12 levels": "",
-            "consumes 25 levels": "",
-            "Consumes 50 levels.": "",
-            "consumes 20 levels to initialize": "",
-            "consumes 2 levels after initialization": "",
-            
-            "Adamantine Will": "",
-            " generated [ADAMANTINE WILL]": "",
-    
-            "Crimson Spark": "",
-            " generated [CRIMSON SPARK]": "",
-    
-            "Fang Attack": "",
-            "Sanctum_Fangs": "",
-            " used [FANG ATTACK]": "",
-    
-            "Fireball": "",
-            " used [FIREBALL]": "",
-    
-            "Flying Boat": "",
-            " generated [FLYING BOAT]": "",
-            " destroyed boat.": "",
-            "No boat found to destroy.": "",
-            
-            "Frostlock": "",
-            " generated [FROSTLOCK]": "",
-            "frostlock": "",
-    
-            "Great Nullifier": "",
-            " used [GREAT NULLIFIER]": "",
-    
-            "Iron Golem": "",
-            " generated [IRON GOLEM]": "",
-    
-            "Kill": "",
-            " generated [KILL]": "",
-    
-            "Lightning Bolt": "",
-            " vanished with [TRAVEL CALL]": "",
-    
-            "Magnificent Mansion": "",
-            " generated [Magnificent Mansion]": "",
-            "§6Magnificent Mansion has been forged into existance.": "",
-            "§6You have transported away from Magnificent Mansion!": "",
-            "§6You have been transported to Magnificent Mansion!": "",
-            "§cThis dimension is incompatible to use Magnificent Mansion.": "",
-            "§6Your portal has been closed!": "",
-            "§cYou are too near to close your portal!": "",
-            "§cYou are too far away to close your portal!": "",
-    
-            "Mass Heal": "",
-            " generated [MASS HEAL]": "",
-    
-            "Returning Tides": "",
-            "§9Your home has been saved!": "",
-            "§cTELEPORT CANCELED! You must stay still to teleport!": "",
-            " generated [RECALL]": "",
-            "§9Returning Tides activated...": "",
-            "§cThis dimension is incompatible to use Returning Tides.": "",
-            "§9Set home by first standing on an enchanting table.": "",
-            "§cTELEPORT CANCELED! You home is either void or destroyed!": "",
-    
-            "Scatterstorm": "",
-            " generated [SCATTERSTORM]": "",
-    
-            "Swordfall": "",
-            " generated [SWORDFALL]": "",
-            "Spell is already in use!": "",
-    
-            "Tetra_Slime": "",
-            "Tetra Slime": "",
-            " generated [TETRA SLIME]": "",
-    
-            "Truelight Glow": "",
-            " generated [TRUELIGHT GLOW]": "",
-            
-            "World Soar": "",
-            " generated [WORLD SOAR]": "",
-    
-            "Worm Toothed Burrower": "",
-            " generated [WORM-TOOTHED BURROWER]": "",
-    
-        # Maps #
-        #   #
-            "Dormis Courtyard Map": "",
-            "Glacium Hotsprings Map": "",
-            "Omnidrome Palace Map": "",
-            "Pax Portal Map": "",
-            "Sanctum Embassy Map": "",
-            "Tetra Tree Map": "",
-            "Twice-Abandoned Mineshaft Map": "",
-    
-        # Beginner book #
-        #   #
-            "Species Beginner Book": "",
-            "Use to join a species.": "",
-            "Click to join a species. This book is a one-time use.": "",
-    
-    
-        # Book of arbitrium #
-        #   #
-            "BOOK OF ARBITRIUM": "",
-            "Use to change species.": "",
-            "------------------------------\nWould you like to be a ": "",
-            "------------------------------\nWould you like to be an ": "",
-            "Click here to change species.": "",
-            "You are now an ": "",
-            "You are now a ": "",
-            "You are already an ": "",
-            "You are already a ": "",
-            ".": "",
-            "!": "",
-    
-            "Automech": "智械族",
-            "?\n+ Are greatly resiliant to damage and knockback\n+ Have saturation while standing on a redstone block\n+ Have saturation and increased speed while in Omnidrome\n- Are slower than other species, especially when wet\n\n": "",
-            
-            "Dweller": "潜居者",
-            "?\n+ Have increased mining speed\n+ Have permanent night vision\n- Are sensitive to bright light\n- Are always hungry and are never satisfied with food\n\n": "",
-            
-            "Enderling": "末影族",
-            "?\n+ Can teleport by holding sneak and right-clicking with nothing in the offhand\n+ Teleport range is greatly increased in The End\n+ Chorus fruit will teleport you over a much larger spread distance than normal\n- Will take damage from sources of water\n\n": "",
-    
-            "Faefolk": "仙灵",
-            "?\n+ Can jump two blocks high\n+ Have increased movement speed\n+ Have increased jump height and movement speed in the Faewild\n+ Will passively gain small amounts of experience points over time \n- Have decreased attack damage\n\n": "",
-    
-            "Frostkin": "霜冻族",
-            "?\n+ Are more resilient to damage\n+ Have immunity to Slowness and Poison\n+ Are unaffected by the frigid colds of Glacium \n- Become weak and hungry while in hot climates\n- Take increased damage from Fire and lava\n\n": "",
-    
-            "Human": "人类",
-            "?\n+ Have Luck x5 and Hero of the Village x5 when in the Overworld\n- Have Bad Luck x5 in every other dimension\n\n": "",
-    
-            "Hunter": "猎人",
-            "?\n+ Hunters assimilate what they eat. Eating raw food will \"morph\" you into something resembling what you ate\n+ Drinking milk, honey or getting too hungry will \"de-morph\" you\n- Large quantities of food are required to satisfy you each day\n- Being \"morphed\" takes a considerable amount of effort and energy, making you hungrier\n\n": "",
-    
-            "Nereid": "海生族",
-            "?\n+ Have perminant water breathing and night vision\n+ Have increased movement speed and mining speed while underwater or in rain\n+ Conduit Power will regenerate you\n- Become weak and hungry while in hot climates \n- Have slightly decreased movement speed outside of water\n\n": "",
-    
-            "Netherkin": "下界族",
-            "?\n+ Have perminant fire resistance and night vision \n+ Have increased attack damage when on fire or in lava\n+ Have increased attack damage in the nether \n- Will take damage from sources of water\n\n": "",
-    
-            "Outlander": "异界者",
-            "?\n+ Can turn invisible after not moving for a while\n+ Will regenerate health when hungry\n+ Can backstab entities, inflicting three times the damage when hitting an entity from behind\n- Cannot turn invisible while in Sanctum\n- Have Mining Fatigue while in Sanctum\n\n": "",
-    
-            "Realmkeeper": "护域者",
-            "?\n+ Have increased max health\n+ Wearing full gold armor empowers you\n- Wearing stronger armor than gold will heavily weaken you\n- Will lose extra health when below y=25\n\n": "",
-    
-            "Villain": "灾厄族",
-            "?\n+ Are more resilient to damage\n+ Have increased attack damage\n+ Have slightly increased attack speed \n- Iron golems will always be hostile\n- Villagers will give you Bad Omen\n- Cannot be given Hero of the Village\n\n": "",
-    
-        # Glacium #
-        #   #
-            "Frosbeak": "",
-            "Jeg skiver!": "",
-    
-            "Froscuisses": "",
-            "Jeg er mote!": "",
-    
-            "Frosfang": "",
-            "jeg biter!": "",
-    
-            "Frosplakkrt": "",
-            "vokte hjertet mitt!": "",
-    
-            "Frossabattn": "",
-            "jeg løper!": "",
-    
-            "Viceroy's Visor": "",
-            "Jeg ser!": "",
-    
-            "Glacium Glider": "",
-            "Traveler's largesse": "",
-    
-            "Glacium Halberd": "",
-    
-            "Ice Wand": "",
-    
-            "Frozen Recurve": "",
-    
-        # Panacea #
-        #   #
-            "Panaspore": "",
-    
-            "Vitality Tunic": "",
-            "Vitality Chestplate": "",
-            "one of three": "",
-    
-            "Vitality Leggings": "",
-            "two of three": "",
-    
-            "Vitality Boots": "",
-    
-            "A Mortal Cull": "",
-            "Still warm from the great forge": "",
-    
-        # Omnidrome #
-        #   #
-            "Null": "",
-    
-            "Void Bomb": "",
-            "void bomb": "",
-            "A vague feeling tells you not to use this.": "",
-            "DROP OF VOID": "",
-    
-        # Sanctum #
-        #   #
-            "Ruination Capsule": "",
-            "A part still lives.": "",
-    
-            "Shepherdess Cloak": "",
-            "Shepherdess_Cloak": "",
-            "Be safe my little one, I'll only be gone a little while...": "",
-    
-            "Stolen Sword": "",
-            "This item has been looted off someone before.": "",
-    
-        # The Brine #
-        #   #
-    
-    
-        # Potions #
-        #   #
-    
-        # Other #
-        #   #
-            "Paxmaker Sword": "",
-            "A protector, usque in diem, cum omnes gladiis sunt comminutae.": "",
-    
-            "Carthendryll": "",
-            "The end of all realms is The End.": "",
-    
-            "Feilfri": "",
-            "og pickaxen min": "",
-    
-            "Jewel_of_Adhain": "",
-            "An spréach a chuir tús leis ar fad.": "",
-    
-            "Jewel_of_Fuar": "",
-            "Éilíonn an geimhreadh tost.": "",
-    
-            "Skogabogg Scimitar": "",
-            "A sword by any other name would sting as sharp": "",
-    
-            "Thrall\'s Crown" : "",
-            "This does not belong to you.": "",
-    
-            "Nightfall": "",
-            "It returned from the Void different...": "",
-    
-    # Entities #
-    #   #
-    
-        # Boss #
-        #   #
+
+    "§2__comment_0186": "§c ### Void ###",
+
+        "§2__comment_0187": "§c enter_void",
+            "The Space Between Spaces": "",
+        "§2__comment_0188": "§c random",
+            "Reverse Lootbox": "",
+            "Fall to the bottom of the Void. End up in a random dimension.": "",
+        "§2__comment_0189": "§c reroll",
+            "Well, That's Unfortunate": "",
+            "Roll the dice. Get sent to the Void... Again.": "",
+
+"§2__comment_0190": "§g#################################",
+"§2__comment_0191": "§g # Dialog #",
+"§2__comment_0192": "§g#################################",
+
+
+
+"§2__comment_0193": "§g#################################",
+"§2__comment_0194": "§g # Enchantment #",
+"§2__comment_0195": "§g#################################",
+
+    "Abstraction": "",
+    "Boldness": "",
+    "Butchering": "",
+    "Cleaving": "",
+    "Defusing": "",
+    "Dentine Touch": "",
+    "Ferocity": "",
+    "Flame Walker": "",
+    "Float Walker": "",
+    "Flood Walker": "",
+    "Guarding": "",
+    "Mortality": "",
+    "Pushback": "",
+    "Rending": "",
+    "Reverse Thorns": "",
+    "Searing Surface": "",
+    "Shrewdness": "",
+    "Wisdom": "",
+    
+    "§2__comment_0196": "§c Boons",
+    "Boon of Astuteness": "",
+    "Boon of Banishment": "",
+    "Boon of Blinding": "",
+    "Boon of Chiseling": "",
+    "Boon of Freezing": "",
+    "Boon of Integrity": "",
+    "Boon of Poisoning": "",
+    "Boon of Quenching": "",
+    "Boon of Scorning": "",
+    "Boon of Silver": "",
+    "Boon of Spectrality": "",
+    "Boon of Vitality": "",
+    "Boon of Weakening": "",
+    "Boon of Withering": "",
+
+    "§2__comment_0197": "§c Curses",
+    "Curse of Decaying": "",
+    "Curse of Devouring": "",
+    "Curse of Dishonor": "",
+    "Curse of Dullness": "",
+    "Curse of Famine Walker": "",
+    "Curse of Glowing": "",
+    "Curse of Instability": "",
+    "Curse of Lethargy": "",
+    "Curse of Maiming": "",
+    "Curse of Sentience #1": "",
+    "Curse of Sentience #2": "",
+    "Curse of Sentience #3": "",
+    "Curse of Sentience #4": "",
+    "Curse of Sentience #5": "",
+    "Curse of Sentience #6": "",
+    "Curse of Sentience #7": "",
+
+    "§2__comment_0198": "§c Enhanced",
+    "Enhanced Fire Aspect": "",
+    "Enhanced Frost Walker": "",
+    "Enhanced Mending": "",
+    "Enhanced Thorns": "",
+
+    "§2__comment_0199": "§c Technical",
+    "Lunar Concordance": "",
+    "It returned from the Void different...": "",
+
+"§2__comment_0200": "§g#################################",
+"§2__comment_0201": "§g # Function #",
+"§2__comment_0202": "§g#################################",
+
+        "§2__comment_0203": "§c welcome_text",
+            "Use \"/function bracken:config\" to configure settings for the Bracken Pack.\nAdditionally, player species can be changed with /team join (it may take a moment to apply changes).": "",
+    
+    "§2__comment_0204": "§c  ### Admin ###",
+
+        "§2__comment_0205": "§c start_varskstorm",
+            "Varskstorm initiated": "",
+        "§2__comment_0206": "§c holdscout",
+            "Holdkeeper": "",
+            "Holdscout": "",
+        "§2__comment_0207": "§c mimic",
+            "Mimic": "",
+        "§2__comment_0208": "§c aquatic_sentinel",
+            "Sentinel": "",
+        "§2__comment_0209": "§c pirate_captain",
+            "Pirate Captain": "",
+        "§2__comment_0210": "§c pirate_deckhand",
+            "Pirate Deckhand": "",
+        "§2__comment_0211": "§c pirate_gunner",
+            "Pirate Gunner": "",
+        "§2__comment_0212": "§c arrowsmith",
+            "Arrowsmith": "",
+            "Arrow of True Love": "",
+        "§2__comment_0213": "§c bohemian",
+            "Bohemian": "",
+            "Snake Oil": "",
+            "Totally Useless": "",
+            "Beastly Rose": "",
+        "§2__comment_0214": "§c fae_guard",
+            "Fae Guard": "",
+            "Rosethorn": "",
+            " By any other name would sting as sharp?": "",
+        "§2__comment_0215": "§c ferryman",
+            "Ferryman": "",
+        "§2__comment_0216": "§c grimm_wolf",
+            "Grimm Wolf": "",
+        "§2__comment_0217": "§c hermit",
+            "Hermit": "",
+            "Secret Army": "",
+        "§2__comment_0218": "§c keeperscout",
+            "Keeperscout": "",
+        "§2__comment_0219": "§c mad_knight",
+            "Mad Knight": "",
+        "§2__comment_0220": "§c pack_rat",
+            "Pack Rat": "",
+        "§2__comment_0221": "§c playwright",
+            "Playwright": "",
+        "§2__comment_0222": "§c queene_maiden",
+            "Queene Maiden": "",
+            "Eat em' up!": "",
+        "§2__comment_0223": "§c gvenhildir",
+            "Gvenhildir": "",
+        "§2__comment_0224": "§c watchman",
+            "Watchkin": "",
+        "§2__comment_0225": "§c iron_talos",
+            "Iron Talos": "",
+        "§2__comment_0226": "§c copper_talos",
+            "Copper Talos": "",
         
-            # Bygone Viceroy #
-            #   #
-                "Bygone Viceroy": "",
-                "Frostforged": "",
+    "§2__comment_0227": "§c ### Config ###",
+
+        "§2__comment_0228": "§c build_dialog",
+            "Bracken Pack Configuration": "",
+            "Interdimensional Travel": "",
+            "This will affect whether players are allowed to travel between the new dimensions added from the Bracken Pack.": "",
+            "Teams": "",
+            "This will not affect gameplay. Use of teams may make the Bracken Pack incompatible with other datapacks.": "",
+            "Species": "",
+            "This will not force players to leave their current species. If disabled all commands for player species will no longer be activated. The Species Beginner Book will no longer be handed out to new players but both the Beginner Species Book and the Book of Arbitrium will still allow players to change species.": "",
+            "Beginner Species Selection Dialog": "",
+            "If disabled the dialog selection that shows for new players will no longer activate.": "",
+            "Beginner Dimension Selection Dialog": "",
+            "If disabled the dialog selection that shows for new players will no longer allow starting in other dimensions.": "",
+            "Ability Books": "",
+            "If disabled all Ability Books will no longer activate their effects and a unique message will be displayed if an attempt is made to use them. This does not affect the Beginner Species Book nor the Book of Arbitrium. It will still be possible to obtain Ability Books from loot tables.": "",
+            "Portal Keys": "",
+            "If disabled all Pax Portals will no longer need Portal Keys to access dimensions. Portal Keys can still be found in loot tables. Pax Portals may require being turned off before change has taken affect.": "",
+            "Exit without saving": "",
+            "Reset to default": "",
+            "Apply changes": "",
+
+    "§2__comment_0229": "§c ### Dimension ###",
+
+        "§2__comment_0230": "§c brine_brewing",
+            "Potion of Aquatic Enhancement": "",
+            "Potion of Astral Projection": "",
+            "Potion of Blindness": "",
+            "Potion of Greed": "",
+            "Potion of Haste": "",
+            "Potion of Levitation": "",
+            "Potion of Nausea": "",
+            "Abyssal Toxin": "",
+            "Potion of Withering": "",
+
+            "§2__comment_0231": "§c convert_vanilla_potions",
+                "Potion of Night Vision": "",
+                "Potion of Invisibility": "",
+                "Potion of Leaping": "",
+                "Potion of Fire Resistance": "",
+                "Potion of Swiftness": "",
+                "Potion of Slowness": "",
+                "Potion of the Turtle Master": "",
+                "Potion of Healing": "",
+                "Potion of Harming": "",
+                "Potion of Poison": "",
+                "Potion of Regeneration": "",
+                "Potion of Strength": "",
+                "Potion of Weakness": "",
+                "Potion of Luck": "",
+                "Potion of Water Breathing": "",
+                "Potion of Slow Falling": "",
+                "Potion of Wind Charging": "",
+                "Potion of Weaving": "",
+                "Potion of Oozing": "",
+                "Potion of Infestation": "",
+
+        "§2__comment_0232": "§c gateway",
+            "§2__comment_0233": "§c remove markers",
+                "The portal has been deactivated.": "",
+            "§2__comment_0234": "§c text_reference_point",
+                "The portal has been activated.": "",
+
+        "§2__comment_0235": "§c first_time_text",
+                "You are approaching a border between dimensions for the first time.": "",
+            "§2__comment_0236": "§c faewild_to_overworld",
+                "Beneath you lies the Overworld": "",
+                "Descend at your own risk": "",
+            "§2__comment_0237": "§c faewild_to_pax",
+                "There is something higher still": "",
+                "Ascend more and you will arrive in Pax!": "",
+            "§2__comment_0238": "§c nether_to_sanctum",
+                "Venture deeper and you will arrive in Sanctum!": "",
+            "§2__comment_0239": "§c nether_to_underdark",
+                "Venture higher and you will arrive in the Underdark!": "",
+            "§2__comment_0240": "§c omniportal",
+                "The door opens... If you couldn't before, you can now use end crystals to travel between Omnidrome and Sanctum!": "",
+            "§2__comment_0241": "§c overworld_to_brine",
+                "Look into the top surface of an activated conduit to arrive in the Brine!": "",
+            "§2__comment_0242": "§c overworld_to_faewild",
+                "The air thins and you feel lighter": "",
+                "Venture higher and you will arrive in the Faewild!": "",
+            "§2__comment_0243": "§c overworld_to_underdark",
+                "There's nothing below bedrock right?": "",
+            "§2__comment_0244": "§c pax_to_faewild",
+                "Venture deeper and you will arrive in the Faewild!": "",
+            "§2__comment_0245": "§c sanctum_to_nether",
+                "Venture higher and you will arrive in the Nether!": "",
+            "§2__comment_0246": "§c sanctum_to_void",
+                "Venture deeper and you will arrive in the Void!": "",
+            "§2__comment_0247": "§c underdark_to_nether",
+                "Venture deeper and you will arrive in the Nether!": "",
+            "§2__comment_0248": "§c underdark_to_overworld",
+                "Venture higher and you will arrive in the Overworld!": "",
+
+        "§2__comment_0249": "§c spawn_platforms",
+            "§2__comment_0250": "§c dormis_spawn_platform",
+                "Dormis travel loading...": "",
+                "A cage in Dormis has been loaded...": "",
+            "§2__comment_0251": "§c sanctum_to_omnidrome",
+                "§a§k ashfdjkl §r§a[_MAIN_] OMNIDROME SPAWN LOADED §kashfdjkl": "",
+
+        "§2__comment_0252": "§c title_cards",
+            "§2__comment_0253": "§c dormis",
+                "The Great Cosmic Prison": "",
+            "§2__comment_0254": "§c glacium",
+                "Realm of Abandon": "",
+            "§2__comment_0255": "§c omnidrome",
+                "The Forbidden Dimension": "",
+            "§2__comment_0256": "§c panacea",
+                "Realm of the Old Mods": "",
+            "§2__comment_0257": "§c pax",
+                "Realm of Peace": "",
+            "§2__comment_0258": "§c sanctum",
+                "Realm of The Slain Mod": "",
+            "§2__comment_0259": "§c the_brine",
+                "The Sequestered Realm": "",
+            "§2__comment_0260": "§c the_faewild",
+                "The Dawn Above": "",
+            "§2__comment_0261": "§c the_underdark",
+                "The Dusk Beneath": "",
+            "§2__comment_0262": "§c varskspace",
+                "The Traveler's Path": "",
+            "§2__comment_0263": "§c void",
+                "The Abyss Between Worlds": "",
+    
+    "§2__comment_0264": "§c ### Entity ###",
+
+        "§2__comment_0265": "§c alphie",
+            "Alphie": "",
+            "Respawn Alphie": "",
+            "not gone yet": "",
+
+        "§2__comment_0266": "§c Boss",
+            "§2__comment_0267": "§c Bygone Viceroy",
                 "vicefrost attack": "",
                 "Active half of the Bygone Viceroy": "",
                 "Motive half of the Bygone Viceroy": "",
-            
-            # Project Ruination #
-            #   #
-                "Project Ruination": "",
-                "varsk_bomb": "",
+                "Bygone Viceroy": "",
+                "Frostforged": "",
+
+            "§2__comment_0268": "§c Fae Emperor",
+                "Emperor Lotophage: \"What led you here...\"": "",
+                "Fae Emperor": "",
+                "Immortal Shovel": "",
+                "Warped Bomb": "",
+                "Fae Royal Guard": "",
+                "What dreams may come, When we have shuffled off this mortal coil?": "",
+                "Emperor Lotophage: \"Oh? Do you remember me?\"": "",
+
+            "§2__comment_0269": "§c Kraken",
+                "Kraken": "",
+                "Ink Bomb": "",
+
+            "§2__comment_0270": "§c Ostiarius",
+                "Ostiarius": "",
                 "Nulliform": "",
-                "Construct": "",
-                "VOIDBREACH INITIATED: 01111-01 011011-1 01110101 00100000 0110-111 01101001 01110110 01100101 00100000 01101101 01100101 00100-00 01101110 0110-111 00100000 01100011 011-1000 01101111 01101001 01100011 011-0101": "",
+                "Doom Event": "",
                 "VARSKTECK ACTIVATED: 01001001 00100000 01110111 01101001 01101100 01101100 00100000 01100010 01101111 01110010 01110010 01101111 01110111 00100000 01100110 01110010 01101111 01101101 00100000 01100001 01101110 00100000 01100001 01101100 01101100 01111001": "",
-                "Project's Doom Event": "",
+                "VOIDBREACH INITIATED: 01111-01 011011-1 01110101 00100000 0110-111 01101001 01110110 01100101 00100000 01101101 01100101 00100-00 01101110 0110-111 00100000 01100011 011-1000 01101111 01101001 01100011 011-0101": "",
                 "SYSTEM RESTART: STAND BY FOR EXTRACTION PROCESS - 01001001 00100000 01101110 01100101 01100101 01100100 00100000 01111001 01101111 01110101 01110010 00100000 01110000 01101111 01110111 01100101 01110010": "",
-    
-            # Solatium Thrall #
-            #   #
-                "Solatium Thrall": "",
-                "Blast_Warning": "",
+            
+            "§2__comment_0271": "§c Solatium Thrall",
                 "Thrall Blast": "",
+                "Thrall: You shall have your reward...\"": "",
+                "Solatium Thrall": "",
+                "Thrall: My true name... Thank you.\"": "",
                 "Thrall: Do you think I could not see into your heart?\"": "",
                 "Thrall: Hush!\"": "",
-                "Solatium_Field": "",
+                "Solatium Field": "",
                 "Thrall: My heart, it gives me right. May the tyrant rage.\"": "",
                 "Thrall: Are you moved now?\"": "",
                 "Thrall: Not yet, not yet.\"": "",
+                "Crown Blaze": "",
                 "Blight Rider": "",
                 "Fireblight": "",
                 "Thrall: The heart grows hard, if you can face the horrors of this world.\"": "",
                 "Thrall: I wished, I could have spared you this...\"": "",
-                "Thrall\'s Retribution": "",
-                "Thrall: You shall have your reward...\"": "",
+                "The Thrall speaks: \"Are you afraid?\"": "",
+                "The Thrall speaks: \"And then?\"": "",
                 "The Thrall speaks: \"You know that I have the strictest orders not allow anyone near the prisoners...\"": "",
                 "The Thrall speaks: \"This villain, in this very hour!\"": "",
                 "The Thrall speaks: \"And this is?\"": "",
@@ -912,140 +894,845 @@
                 "The Thrall speaks: \"The hour of vengeance has come.\"": "",
                 "The Thrall speaks: \"Who hardly lives, And like a shadow looks?\"": "",
                 "The Thrall speaks: \"This cannot be, this cannot be.\"": "",
-                "The Thrall speaks: \"Are you afraid?\"": "",
-                "The Thrall speaks: \"And then?\"": "",
-                "Thrall: My true name... Thank you.\"": "",
-                "Crownblaze": "",
-                "Blightheart": "",
-    
-            # Sporangium #
-            #   #
-                "Deca Slime": "",
-                "The sporangium is metamorphosing into something...": "",
+
+            "§2__comment_0272": "§c Sporangium",
+                "Mature Sporangium": "",
                 "nematocyst": "",
                 "The prey flees! The hunt begins...": "",
-                "A rusty weapon was excreted by the Tetra Slime.": "",
-                "Mature Sporangium": "",
                 
-            # The Disruptor #
-            #   #
+            "§2__comment_0273": "§c The Disruptor",
                 "The Disruptor": "",
     
-            # Unsung #
-            #   #
+            "§2__comment_0274": "§c Unsung",
                 "Unsung": "",
-                "Pertinax creatura? Prope es?": "",##帅哥你谁？
-    
-        # Glacium #
-        #   #
-            "Snowman": "",
-            "Ice Pixie": "",
-            "Stray Steed": "",
-            "Gvenhildir": "",
-            "Gvenhildir\'s Trident": "",
-            "Weapon of a former Valkyrie": "",
-            "Painted Mask": "",
-    
-        # Panacea #
-        #   #
-            "Rain Event": "",
-            "killed!": "",
-            "Chlorocrafter": "",
-    
-        # Sanctum #
-        #   #
-            "Wither has been banished from this realm.": "",
-            "Proto-Golem": "",
-    
-        # The Underdark #
-        #   #
-            "Polyfolus": "",
-            "polyfolus": "",
-            "poisonous gas": "",
-            "Lost Miner": "",
-            "thx Aza": "",
-    
-        # The Brine #
-        #   #
-            "Pirate Captain": "",
-            "Incorruptible Cutlass": "",
-    
-        # Jukebox #
-        #   #
-            "Now Playing: Arnold Rynux - Brine": "",
-            "Now Playing: Arnold Rynux - Faewild": "",
-            "Now Playing: Arnold Rynux - Glacium": "",
-            "Now Playing: Arnold Rynux - Pax": "",
-            "Now Playing: Arnold Rynux - Underdark": "",
-            "Now Playing: Arnold Rynux - Viceroy": "",
-    
-        # Other #
-        #   #
-            "Phantom Rider": "",
-            "Phantom Boss": "",
-    
-    # Config #
-    #   #
-        "[Normal]": "",
-        "[Incendium]": "",
-        "[Enable]": "",
-        "[Disable]": "",
-        " ": " ",
-        "Bracken Pack Config:\n": "",
-        "All options are enabled by default.": "",
-        "___________________": "___________________",
-    
-        "* Ability Books": "",
-        "Enable/Disable Ability Books: \nIf disabled all Ability Books will no longer activate their effects and a unique message will be displayed if an attempt is made to use them. This does not affect the Beginner Species Book nor the Book of Arbitrium. It will still be possible to obtain Ability Books from loot tables.": "",
-        "Ability Books have been disabled. Whenever a player uses an Ability Book it will no longer be functional.": "",
-        "Ability Books are already disabled!": "",
-        "Ability Books have been enabled. Whenever a player uses an Ability Book it will now be functional.": "",
-        "Ability Books are already enabled!": "",
-    
-        "* Pax Portal requires keys": "",
-        "Enable/Disable Portal Keys: \nIf disabled all Pax Portals will no longer need Portal Keys to access dimensions. Portal Keys can still be found in loot tables. Pax Portals may require being turned off before change has taken affect.": "",
-        "Use of portal keys has been disabled. Pax Portals will no longer require keys to access dimensions.": "",
-        "Pax Portal keys are already disabled!": "",
-        "Use of portal keys has been enabled. Pax Portals will now require Portal Keys to be obtained before access to dimensions.": "",
-        "Pax Portal keys are already enabled!": "",
-    
-        "* Species of the Planes": "",
-        "Enable/Disable Species: \nThis will not force players to leave their current species. If disabled all commands for player species will no longer be activated. The Species Beginner Book will no longer be handed out to new players but both the Beginner Species Book and the Book of Arbitrium will still allow players to change species.": "",
-        "Species have been enabled. Pack will now run functions for species. Beginner Book will be handed out to new players.": "",
-        "Species are already enabled!": "",
-        "Species have been disabled. Pack will no longer run functions for species. Beginner Book will cease to be handed out to new players.": "",
-        "Species are already disabled!": "",
-    
-        "* Use of teams in datapack": "",
-        "Enable/Disable Teams: \nThis will not affect gameplay. Use of teams may make the Bracken Pack incompatible with other datapacks.": "",
-        "Use of teams within the Bracken Pack has been disabled. Player names will now be the default color.": "",
-        "Use of teams is already disabled!": "",
-        "Use of teams within the Bracken Pack has been enabled. Player names will now match the color that represents their species.": "",
-        "Use of teams is already enabled!": "",
-    
-        "* Nether Height": "",
-        "Nether Height: \nIncendium is a popular datapack by Starmute that revamps the Nether. Crucially, it increases the height of the nether. Setting this option to \"Incendium\" will change the height when players teleport to and from the Underdark to match the nether height with Incendium.": "",
-        "Nether height has been set to Incendium. Travel between the nether and the Underdark now matches the nether height with Incendium.": "",
-        "Nether height is already set to Incendium!": "",
-        "Nether height has been set to the normal vanilla height.": "",
-        "Nether height is already set to Normal!": "",
-    
-        "Use \"/function bracken:config\" to configure settings for the Bracken Pack": "",
-    
-    # Other #
-    #   #
-        "Respawn Alphie": "",
-        "not gone yet": ""
-    
-    # Unmade #
-    #   #
-    #faevillagers
-    #brine tp
-    #custom posions
-    #panacea new items
-    #panacea armor
-    #glacium new items
-    #paxmaker sword
-    #thrall crown
+                " has heard ": "",
 
-    }
+        "§2__comment_0275": "§c Dormis",
+            "Betrayerkin": "",
+            "Bonewaller": "",
+            "Feral Fae": "",
+            "Forsaken Miner": "",
+            "Blinded Markskin": "",
+            "Phariserpens": "",
+            "Plunderer": "",
+
+        "§2__comment_0276": "§c Glacium",
+            "Bowkin": "",
+            "Dire Wolf": "",
+            "Frostmount": "",
+            "Riderkin": "",
+            "Stray Steed": "",
+            "Ice Pixie": "",
+            "Slayerkin": "",
+            "Snowman": "",
+            "Spearkin": "",
+    
+        "§2__comment_0277": "§c Omnidrome",
+            "Adapter-T": "",
+            "Capaciphite": "",
+            "Macroprocessor": "",
+            "Nutriblast": "",
+            "Nutrimonitor": "",
+            "Parser-B": "",   
+
+        "§2__comment_0278": "§c Panacea",
+            "Adult Silurain Wolf": "",
+            "Autochthonous Piglin Brute": "",
+            "Autochthonous Piglin": "",
+            "Baby Yakitubba": "",
+            "Yakitubba": "",
+            "Daeodon": "",
+            "Dehydrated Ventithrub": "",
+            "Giant Sniffer": "",
+            "Gothrum": "",
+            "Juvenile Silurain Wolf": "",
+            "Mature Ventithrub": "",
+            "Perrterror Creeper": "",
+            "Ventithrub": "",
+
+        "§2__comment_0279": "§c Pax",
+            "Wither has been banished from this realm.": "",
+        
+        "§2__comment_0280": "§c Sanctum",
+            "Marauder": "",
+            "Netherite Golem": "",
+            "Whirlwind": "",
+            
+            "Proto-Golem": "",
+            
+        "§2__comment_0281": "§c The Brine",
+            "Distorted Nereid": "",
+            "Fathomless": "",
+            "Sphyrna": "",
+            "Bobbit Worm Titan": "",
+            "Bobbit Worm": "",
+            "Dunkleosteus": "",
+            "Gavsakka": "",
+
+            "Incorruptible Cutlass": "",
+
+        "§2__comment_0282": "§c The Faewild",
+            "Fae Ranger": "",
+            "Knightmare": "",
+            "Mayor": "",
+            "Mim Giant": "",
+        
+        "§2__comment_0283": "§c The Underdark",
+            "Jotun Bat": "",
+            "Lost Miner": "",
+            "Thx Aza": "",
+            "Poisonous Gas": "",
+            "Polyfolus": "",
+            "Smeaglin": "",
+            
+        "§2__comment_0284": "§c Varskspace",
+            "Varsk Bomb": "",
+    
+    "§2__comment_0285": "§c ### Item ###",
+        
+        "§2__comment_0286": "§c unruly_compass",
+            "Unbound Varskforce ": "",
+
+        "§2__comment_0287": "§c Ability Books",
+            "You do not have enough levels to use this book.": "",
+
+            " generated [ADAMANTINE WILL]": "",
+
+            " generated [CRIMSON SPARK]": "",
+
+            " used [FANG ATTACK]": "",
+            "Sanctum Fangs": "",
+
+            " used [FIREBALL]": "",
+            
+            " destroyed boat.": "",
+            "No boat found to destroy.": "",
+            " generated [FLYING BOAT]": "",
+            
+            " generated [FROSTLOCK]": "",
+    
+            " used [GREAT NULLIFIER]": "",
+    
+            " generated [IRON GOLEM]": "",
+    
+            "Concentrated Void Burst": "",
+            " generated [KILL]": "",
+    
+            " generated [Magnificent Mansion]": "",
+            "§cThis dimension is incompatible to use Magnificent Mansion.": "",
+            "§6Your portal has been closed!": "",
+            "§cYou are too near to close your portal!": "",
+            "§cYou are too far away to close your portal!": "",
+            "§6Magnificent Mansion has been forged into existance.": "",
+            "§6You have transported away from Magnificent Mansion!": "",
+            "§6You have been transported to Magnificent Mansion!": "",
+    
+            " generated [MASS HEAL]": "",
+    
+            "§cThis dimension is incompatible to use Returning Tides.": "",
+            "§9Set home by first standing on an enchanting table.": "",
+            "§9Your home has been saved!": "",
+            "§cTELEPORT CANCELED! You must stay still to teleport!": "",
+            " generated [RETURNING TIDES]": "",
+            "§cTELEPORT CANCELED! You home is either void or destroyed!": "",
+            "§9Returning Tides activated...": "",
+    
+            " generated [SCATTERSTORM]": "",
+    
+            " generated [SUMMON LIGHTNING]": "",
+
+            "Ability is already in use!": "",
+            " generated [SWORDFALL]": "",
+
+            " generated [TETRA SLIME]": "",
+            
+            " vanished with [TRAVEL CALL]": "",
+            
+            " generated [TRUELIGHT GLOW]": "",
+            
+            " generated [VOID PULL]": "",
+
+            " generated [WORLD SOAR]": "",
+    
+            " generated [WORM-TOOTHED BURROWER]": "",
+
+        "§2__comment_0288": "§c ability_book_disabled",
+            "An ability is attempted but nothing happens...": "",
+
+        "§2__comment_0289": "§c species_book_disabled",
+            "Species selection is not allowed in this world!": "",
+
+        "§2__comment_0290": "§c frost_spite",
+            " had the last laugh": "",
+
+    "§2__comment_0291": "§c ### Player ###",
+        
+        "§2__comment_0292": "§c change_race",
+            "You are now an ": "",
+            "You are now a ": "",
+            ".": "",
+            "Species details can be checked at any time with /trigger bracken.species_info": "",
+        "§2__comment_0293": "§c set_home_dimension",
+            "Chunks Loading... Teleportation to ": "",
+            " will occur in a moment. If you die before setting a spawnpoint, you will return to the overworld!": "",
+        "§2__comment_0294": "§c omni_powers",
+            "Theoretical Blaze": "",
+            "Theoretical Creeper": "",
+            "Theoretical Mount": "",
+            "Theoretical Pirate": "",
+            "Theoretical Ravager": "",
+            "Theoretical Snowman": "",
+            "Theoretical Tnt": "",
+            "Theoretical Warden": "",
+
+"§2__comment_0295": "§g#################################",
+"§2__comment_0296": "§g # Death Messages #",
+"§2__comment_0297": "§g#################################",
+
+    "death.attack.enderling_hydrophobia": "%1$s's wave function collapsed",
+    "death.attack.netherkin_hydrophobia": "%1$s's flame went out",
+    "death.attack.hunter_morph": "%1$s's's stomach couldn't handle the transformation",
+    "death.attack.kill_book": "%1$s succumbed to entropy",
+    "death.attack.kill_book.player": "%1$s succumbed to %2$s's entropy",
+
+"§2__comment_0298": "§g#################################",
+"§2__comment_0299": "§g # Jukebox Song #",
+"§2__comment_0300": "§g#################################",
+
+        "Arnold Rynux - Brine": "",
+        "Arnold Rynux - Dormis": "",
+        "Arnold Rynux - Faewild": "",
+        "Arnold Rynux - Glacium": "",
+        "Arnold Rynux - Omnidrome": "",
+        "Arnold Rynux - Pax": "",
+        "Arnold Rynux - Underdark": "",
+        "Arnold Rynux - Varskspace": "",
+        "Arnold Rynux - Viceroy's Theme": "",
+
+"§2__comment_0302": "§g#################################",
+"§2__comment_0303": "§g # Loot Table #",
+"§2__comment_0304": "§g#################################",
+        
+    "Flying Boat": "",
+    "Frost Spite": "",
+    "Combat": "",
+    "Mimic Chest": "",
+    "Dreambow": "",
+
+    "§2__comment_0305": "§c Species Beginner Scroll",
+        "Bracken Species Scroll": "",
+        "Right click to open species options.": "",
+
+    "§2__comment_0306": "§c Ability books",
+        "consumes 1 level": "",
+        "consumes 2 levels": "",
+        "consumes 3 levels": "",
+        "consumes 4 levels": "",
+        "consumes 5 levels": "",
+        "consumes 6 levels": "",
+        "consumes 7 levels": "",
+        "consumes 10 levels": "",
+        "consumes 12 levels": "",
+        "consumes 25 levels": "",
+        "consumes 20 levels to initialize": "",
+        "consumes 2 levels after initialization": "",
+        "3 second wait period": "",
+
+        "Adamantine Will": "",
+        "Crimson Spark": "",
+        "Fang Attack": "",
+        "Fireball": "",
+        "Frostlock": "",
+        "Great Nullifier": "",
+        "Iron Golem": "",
+        "Kill": "",
+        "Magnificent Mansion": "",
+        "Mass Heal": "",
+        "Returning Tides": "",
+        "Scatterstorm": "",
+        "Summon Lightning": "",
+        "Swordfall": "",
+        "Tetra Slime": "",
+        "Travel Call": "",
+        "Truelight Glow": "",
+        "Void Pull": "",
+        "World Soar": "",
+        "Worm Toothed Burrower": "",
+
+    "§2__comment_0307": "§c Articles",
+        "Bandana": "",
+        "Blindfold": "",
+        "Diving Helm": "",
+        "Hypocrite Mask": "",
+        "Night Vision Goggles": "",
+        "Power Arms": "",
+        "Tinted Glasses": "",
+        "Weighted Cuffs": "",
+        "Wolf Hood": "",
+
+    "§2__comment_0308": "§c Dormis",
+        "Pharaoh's Boots": "",
+        "Pharaoh's Chestplate": "",
+        "Pharaoh's Leggings": "",
+        "Pharaoh's Mask": "",
+        
+        "Thrall's Crown" : "",
+        "This does not belong to you.": "",
+
+    "§2__comment_0309": "§c Average Weapons",
+        "When in Main Hand:": "",
+
+        "1 Attack Damage": "",
+        "1.5 Attack Damage": "",
+        "2 Attack Damage": "",
+        "2.5 Attack Damage": "",
+        "3 Attack Damage": "",
+        "3.5 Attack Damage": "",
+        "4 Attack Damage": "",
+        "4.5 Attack Damage": "",
+        "5 Attack Damage": "",
+        "5.5 Attack Damage": "",
+        "6 Attack Damage": "",
+        "6.5 Attack Damage": "",
+        "7 Attack Damage": "",
+        "7.5 Attack Damage": "",
+        "8 Attack Damage": "",
+        "8.5 Attack Damage": "",
+        "9 Attack Damage": "",
+        "9.5 Attack Damage": "",
+        "10 Attack Damage": "",
+        "10.5 Attack Damage": "",
+        "11 Attack Damage": "",
+        "11.5 Attack Damage": "",
+        "12 Attack Damage": "",
+        "12.5 Attack Damage": "",
+        "13 Attack Damage": "",
+        "13.5 Attack Damage": "",
+        "14 Attack Damage": "",
+        "14.5 Attack Damage": "",
+        "15 Attack Damage": "",
+        "15.5 Attack Damage": "",
+        "16 Attack Damage": "",
+        "16.5 Attack Damage": "",
+
+        "0.5 Attack Speed": "",
+        "1 Attack Speed": "",
+        "1.2 Attack Speed": "",
+        "1.6 Attack Speed": "",
+        "2 Attack Speed": "",
+        "3 Attack Speed": "",
+        "4 Attack Speed": "",
+
+        "+2.5% Movement Speed": "",
+        "20% Knockback Resistance": "",
+        "25% Knockback Resistance": "",
+        "4 Armor": "",
+
+        "Bonus Knockback": "",
+        "Shield Blocking": "",
+        "Anti-Disable": "",
+        "Bonus Sneaking Speed": "",
+        "Projectile Deflection": "",
+        "Bonus Sweeping Attack": "",
+
+        "-1 Attack Range": "",
+        "+1 Attack Range": "",
+        "+2 Attack Range": "",
+        
+        "Toothed Sword": "",
+
+        "Copper Bludgeon": "",
+        "Copper Buckler": "",
+        "Copper Cutlass": "",
+        "Copper Dagger": "",
+        "Copper Greatsword": "",
+        "Copper Katana": "",
+        "Copper Rapier": "",
+        "Copper Sabre": "",
+        "Copper Short Spear": "",
+        "Copper Sickle": "",
+        "Copper Warhammer": "",
+
+        "Cryolith Axe": "",
+        "Cryolith Bludgeon": "",
+        "Cryolith Boots": "",
+        "Cryolith Buckler": "",
+        "Cryolith Chestplate": "",
+        "Cryolith Cutlass": "",
+        "Cryolith Dagger": "",
+        "Cryolith Greatsword": "",
+        "Cryolith Helmet": "",
+        "Cryolith Hoe": "",
+        "Cryolith Katana": "",
+        "Cryolith Leggings": "",
+        "Cryolith Pickaxe": "",
+        "Cryolith Rapier": "",
+        "Cryolith Sabre": "",
+        "Cryolith Short Spear": "",
+        "Cryolith Shovel": "",
+        "Cryolith Sickle": "",
+        "Cryolith Sword": "",
+        "Cryolith Warhammer": "",
+
+        "Diamond Shard": "",
+        "Diamond Bludgeon": "",
+        "Diamond Buckler": "",
+        "Diamond Cutlass": "",
+        "Diamond Dagger": "",
+        "Diamond Greatsword": "",
+        "Diamond Katana": "",
+        "Diamond Rapier": "",
+        "Diamond Sabre": "",
+        "Diamond Short Spear": "",
+        "Diamond Sickle": "",
+        "Diamond Warhammer": "",
+
+        "Golden Bludgeon": "",
+        "Golden Buckler": "",
+        "Golden Cutlass": "",
+        "Golden Dagger": "",
+        "Golden Greatsword": "",
+        "Golden Katana": "",
+        "Golden Rapier": "",
+        "Golden Sabre": "",
+        "Golden Short Spear": "",
+        "Golden Sickle": "",
+        "Golden Warhammer": "",
+
+        "Iron Bludgeon": "",
+        "Iron Buckler": "",
+        "Iron Cutlass": "",
+        "Iron Dagger": "",
+        "Iron Greatsword": "",
+        "Iron Katana": "",
+        "Iron Rapier": "",
+        "Iron Sabre": "",
+        "Iron Short Spear": "",
+        "Iron Sickle": "",
+        "Iron Warhammer": "",
+
+        "Block of Lustra": "",
+        "Lustra Axe": "",
+        "Lustra Bludgeon": "",
+        "Lustra Boots": "",
+        "Lustra Buckler": "",
+        "Lustra Chestplate": "",
+        "Lustra Cutlass": "",
+        "Lustra Dagger": "",
+        "Lustra Greatsword": "",
+        "Lustra Helmet": "",
+        "Lustra Hoe": "",
+        "Lustra Katana": "",
+        "Lustra Leggings": "",
+        "Lustra Pickaxe": "",
+        "Lustra Rapier": "",
+        "Lustra Sabre": "",
+        "Lustra Short Spear": "",
+        "Lustra Shovel": "",
+        "Lustra Sickle": "",
+        "Lustra Sword": "",
+        "Lustra Warhammer": "",
+
+        "Meteoric Axe": "",
+        "Meteoric Bludgeon": "",
+        "Meteoric Boots": "",
+        "Meteoric Buckler": "",
+        "Meteoric Chestplate": "",
+        "Meteoric Cutlass": "",
+        "Meteoric Dagger": "",
+        "Meteoric Greatsword": "",
+        "Meteoric Helmet": "",
+        "Meteoric Hoe": "",
+        "Meteoric Katana": "",
+        "Meteoric Leggings": "",
+        "Meteoric Pickaxe": "",
+        "Meteoric Rapier": "",
+        "Meteoric Sabre": "",
+        "Meteoric Short Spear": "",
+        "Meteoric Shovel": "",
+        "Meteoric Sickle": "",
+        "Meteoric Sword": "",
+        "Meteoric Warhammer": "",
+
+        "Netherite Bludgeon": "",
+        "Netherite Buckler": "",
+        "Netherite Cutlass": "",
+        "Netherite Dagger": "",
+        "Netherite Greatsword": "",
+        "Netherite Katana": "",
+        "Netherite Rapier": "",
+        "Netherite Sabre": "",
+        "Netherite Short Spear": "",
+        "Netherite Sickle": "",
+        "Netherite Warhammer": "",
+
+        "Bronze Assarion": "",
+        "Bronze Ingot": "",
+        "Bronze Lepton": "",
+        "Bronze Quadran": "",
+        "Old World Bronze Axe": "",
+        "Old World Bronze Bludgeon": "",
+        "Old World Bronze Boots": "",
+        "Old World Bronze Buckler": "",
+        "Old World Bronze Chestplate": "",
+        "Old World Bronze Cutlass": "",
+        "Old World Bronze Dagger": "",
+        "Old World Bronze Greatsword": "",
+        "Old World Bronze Helmet": "",
+        "Old World Bronze Hoe": "",
+        "Old World Bronze Katana": "",
+        "Old World Bronze Leggings": "",
+        "Old World Bronze Pickaxe": "",
+        "Old World Bronze Rapier": "",
+        "Old World Bronze Sabre": "",
+        "Old World Bronze Short Spear": "",
+        "Old World Bronze Shovel": "",
+        "Old World Bronze Sickle": "",
+        "Old World Bronze Sword": "",
+        "Old World Bronze Warhammer": "",
+
+        "Silversteel Ingot": "",
+        "Silversteel Shekel": "",
+        "Silversteel Axe": "",
+        "Silversteel Bludgeon": "",
+        "Silversteel Boots": "",
+        "Silversteel Buckler": "",
+        "Silversteel Chestplate": "",
+        "Silversteel Cutlass": "",
+        "Silversteel Dagger": "",
+        "Silversteel Greatsword": "",
+        "Silversteel Helmet": "",
+        "Silversteel Hoe": "",
+        "Silversteel Katana": "",
+        "Silversteel Leggings": "",
+        "Silversteel Pickaxe": "",
+        "Silversteel Rapier": "",
+        "Silversteel Sabre": "",
+        "Silversteel Short Spear": "",
+        "Silversteel Shovel": "",
+        "Silversteel Sickle": "",
+        "Silversteel Sword": "",
+        "Silversteel Warhammer": "",
+
+        "Stone Bludgeon": "",
+        "Stone Buckler": "",
+        "Stone Cutlass": "",
+        "Stone Dagger": "",
+        "Stone Greatsword": "",
+        "Stone Katana": "",
+        "Stone Rapier": "",
+        "Stone Sabre": "",
+        "Stone Short Spear": "",
+        "Stone Sickle": "",
+        "Stone Warhammer": "",
+
+        "Verdant Axe": "",
+        "Verdant Bludgeon": "",
+        "Verdant Boots": "",
+        "Verdant Buckler": "",
+        "Verdant Chestplate": "",
+        "Verdant Cutlass": "",
+        "Verdant Dagger": "",
+        "Verdant Greatsword": "",
+        "Verdant Helmet": "",
+        "Verdant Hoe": "",
+        "Verdant Katana": "",
+        "Verdant Leggings": "",
+        "Verdant Pickaxe": "",
+        "Verdant Rapier": "",
+        "Verdant Sabre": "",
+        "Verdant Shovel": "",
+        "Verdant Sickle": "",
+        "Verdant Staff": "",
+        "Verdant Sword": "",
+        "Verdant Warhammer": "",
+
+        "Eye Blossom Wand": "",
+        "Scepter": "",
+        "Torchflower Wand": "",
+        "Tulip Wand": "",
+        "Wanderlight Wand": "",
+        "Wither Rose Wand": "",
+
+        "Wooden Bludgeon": "",
+        "Wooden Buckler": "",
+        "Wooden Cutlass": "",
+        "Wooden Dagger": "",
+        "Wooden Greatsword": "",
+        "Wooden Katana": "",
+        "Wooden Rapier": "",
+        "Wooden Sabre": "",
+        "Wooden Sickle": "",
+        "Wooden Staff": "",
+        "Wooden Warhammer": "",
+
+    "§2__comment_0310": "§c Glacium",
+        "Cryolith Upgrade Smithing Template": "",
+        
+        "Cryolith Crystal": "",
+
+        "Glacium Glider": "",
+        "Traveler's largesse": "",
+
+        "Gvenhildir's Trident": "",
+        "Weapon of a former Valkyrie": "",
+
+        "Painted Mask": "",
+    
+    "§2__comment_0311": "§c Maps",
+        "Brine Portal Map": "",
+        "Dormis Courtyard Map": "",
+        "Glacium Hotsprings Map": "",
+        "Omnidrome Palace Map": "",
+        "Pax Portal Map": "",
+        "Sanctum Embassy Map": "",
+        "Tetra Tree Map": "",
+        "Twice-Abandoned Mineshaft Map": "",
+
+    "§2__comment_0312": "§c Metal Apples",
+        "Bejeweled Apple": "",
+        "Carbon Apple": "",
+        "Copper Apple": "",
+        "Iron Apple": "",
+    
+    "§2__comment_0313": "§c Omnidrome",
+        "Null": "",
+
+        "DROP OF VOID": "",
+        "Void Bomb": "",
+        "A vague feeling tells you not to use this.": "",
+
+    "§2__comment_0314": "§c Paintings",
+        "Painting": "",
+        "Functional Blocks": "",
+        "Minecraft Texture": "",
+        "Minecraft Screenshot": "",
+        "2x3": "",
+        "1x1": "",
+        "4x5": "",
+        "2x2": "",
+        "3x2": "",
+        "4x4": "",
+
+    "§2__comment_0315": "§c Panacea",
+        "Creeper Horn": "",
+        "Calls all nearby creepers.": "",
+
+        "Gothrum Fang": "",
+        "A make-do weapon.": "",
+
+        "Lembas Breadfruit": "",
+        "How many did you eat?": "",
+
+        "A Mortal Cull": "",
+        "Still warm from the great forge.": "",
+
+        "Panaspore": "",
+
+        "Perrterror Gastor": "",
+        "Single-use leaf shield.": "",
+
+        "Yakitubba Hide": "",
+        "Flesh of madness.": "",
+
+    "§2__comment_0316": "§c Portal keys",
+        "Unlocks a door to somewhere...": "",
+
+        "Brine Portal Key": "",
+        "Dormis Portal Key": "",
+        "End Portal Key": "",
+        "Faewild Portal Key": "",
+        "Glacium Portal Key": "",
+        "Nether Portal Key": "",
+        "Omnidrome Portal Key": "",
+        "Overworld Portal Key": "",
+        "Panacea Portal Key": "",
+        "Pax Portal Key": "",
+        "Sanctum Portal Key": "",
+        "Underdark Portal Key": "",
+        "Varskspace Portal Key": "",
+        "Void Portal Key": "",
+    
+    "§2__comment_0317": "§c Potions",
+        "Apple Beverage": "",
+        "Beetroot Beverage": "",
+        "Chorus Fruit Beverage": "",
+        "Cocoa Beans Beverage": "",
+        "Glow Berry Beverage": "",
+        "Honey Beverage": "",
+        "Kelp Beverage": "",
+        "Melon Beverage": "",
+        "Potato Beverage": "",
+        "Sugar Cane Beverage": "",
+        "Sweet Berry Beverage": "",
+        "Wheat Beverage": "",
+
+        "Saturation Potion": "",
+
+    "§2__comment_0318": "§c Sanctum",
+        "Nightfall": "",
+
+        "Construct": "",
+        "Ostiarius Capsule": "",
+        "A part still lives.": "",
+
+        "Shepherdess Cloak": "",
+
+    "§2__comment_0319": "§c Species Fruit",
+        "Automech Fruit": "",
+        "Become Automech": "",
+
+        "Bread": "",
+
+        "Banana": "",
+
+        "Cherry": "",
+
+        "Coconut": "",
+
+        "Dweller Fruit": "",
+        "Become Dweller": "",
+
+        "Enderling Fruit": "",
+        "Become Enderling": "",
+
+        "Faefolk Fruit": "",
+        "Become Faefolk": "",
+
+        "Warped Fig": "",
+        "Become Frostkin": "",
+
+        "Grapes": "",
+
+        "Apple": "",
+        "Become Human": "",
+
+        "Hunter Fruit": "",
+        "Become Hunter": "",
+
+        "Lemon": "",
+
+        "Nereid Fruit": "",
+        "Become Nereid": "",
+
+        "Nether Pepper": "",
+        "Become Netherkin": "",
+
+        "Olive": "",
+
+        "Orange": "",
+
+        "Outlander Fruit": "",
+        "Become Outlander": "",
+
+        "Pale Pear": "",
+
+        "Realmkeeper Fruit": "",
+        "Become Realmkeeper": "",
+
+        "Villain Fruit": "",
+        "Become Villain": "",
+
+    "§2__comment_0320": "§c The Brine #",
+        "Brine Foam": "",
+        "Brine Rod": "",
+        "Cordyceps Powder": "",
+        "Essence of Eternity": "",
+        "Essence of Infinity": "",
+        "Jellyfish Stinger": "",
+        "Lustra Pearl": "",
+        "Lustra Upgrade Smithing Template": "",
+        "Nautilus Chamber": "",
+        "Sentinel Rings": "",
+        "Shark Tooth": "",
+        "Tempest Nectar": "",
+        "Void Petal": "",
+        "Voidfish Venom": "",
+        "Wither Fin": "",
+        "Worm Mandible": "",
+
+    "§2__comment_0321": "§c The Faewild",
+        "Immortal Spade": "",
+        "Stolen from mind. Designs divine.": "",
+
+        "Mim Silk Patch": "",
+        "Mim Silk Boots": "",
+        "Mim Silk Chestplate": "",
+        "Mim Silk Helmet": "",
+        "Mim Silk Leggings": "",
+        "Mim Silk Strand": "",
+
+        "Penance Boots": "",
+        "Penance Chestplate": "",
+        "Penance Leggings": "",
+        "Far-fetched foirfeacht": "",
+
+    "§2__comment_0322": "§c Tools",
+        "Bagpipe": "",
+        "Placeholder": "",
+        "Broken Compass": "",
+        "Chisel": "",
+        "Golden Horn": "",
+        "Paint Brush": "",
+        "Unruly Compass": "",
+
+    "§2__comment_0323": "§c Underdark",
+        "Paxmaker Sword": "",
+        "Protector usque in diem, dum omnes gladii confringentur": "",
+        
+    "§2__comment_0324": "§c Weapon Templates",
+        "Bludgeon Weapon Template": "",
+        "Buckler Weapon Template": "",
+        "Cutlass Weapon Template": "",
+        "Dagger Weapon Template": "",
+        "Greatsword Weapon Template": "",
+        "Katana Weapon Template": "",
+        "Rapier Weapon Template": "",
+        "Sabre Weapon Template": "",
+        "Sickle Weapon Template": "",
+        "Warhammer Weapon Template": "",
+
+"§2__comment_0325": "§g#################################",
+"§2__comment_0326": "§g # Recipe #",
+"§2__comment_0327": "§g#################################",
+
+    "§2__comment_0328": "§c average weapons",
+        "Old World Bronze Assarion": "",
+        "Old World Bronze Ingot": "",
+        "Old World Bronze Lepton": "",
+        "Old World Bronze Quadran": "",
+
+    "§2__comment_0329": "§c food",
+        "Homemade Apple Beverage": "",
+        "Homemade Beetroot Beverage": "",
+        "Homemade Chorus Fruit Beverage": "",
+        "Homemade Cocoa Beans Beverage": "",
+        "Homemade Glow Berry Beverage": "",
+        "Homemade Honey Beverage": "",
+        "Homemade Kelp Beverage": "",
+        "Homemade Melon Beverage": "",
+        "Homemade Potato Beverage": "",
+        "Homemade Sugar Cane Beverage": "",
+        "Homemade Sweet Berry Beverage": "",
+        "Homemade Wheat Beverage": "",
+
+    "§2__comment_0330": "§c mim silk crafting",
+        "Duplicated Enchanted Book": "",
+
+"§2__comment_0331": "§g#################################",
+"§2__comment_0332": "§g # Trim Pattern #",
+"§2__comment_0333": "§g#################################",
+
+    "trim_pattern.bracken.brine": "Coral Armor Trim",
+    "trim_pattern.bracken.void": "Void Armor Trim",
+    "trim_pattern.bracken.omnidrome": "Cyber Armor Trim",
+    "trim_pattern.bracken.varskspace": "Volt Armor Trim",
+    "trim_pattern.bracken.faewild": "Wisdom Armor Trim",
+    "trim_pattern.bracken.dormis": "Judgement Armor Trim",
+    "trim_pattern.bracken.glacium": "Frost Armor Trim",
+    "trim_pattern.bracken.pax": "Peace Armor Trim",
+    "trim_pattern.bracken.sanctum": "Ruin Armor Trim",
+    "trim_pattern.bracken.underdark": "Crystal Armor Trim",
+    "trim_pattern.bracken.panacea": "Vine Armor Trim"
+
+}
