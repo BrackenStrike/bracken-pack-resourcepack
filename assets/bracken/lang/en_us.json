@@ -10,11 +10,18 @@
     "trim_pattern.bracken.sanctum": "Ruin Armor Trim",
     "trim_pattern.bracken.underdark": "Crystal Armor Trim",
     "trim_pattern.bracken.panacea": "Vine Armor Trim",
+    
     "bracken.music.brine": "Arnold Rynux - Brine",
     "bracken.music.faewild": "Arnold Rynux - Faewilds",
     "bracken.music.varskspace": "Arnold Rynux - Varskpace", 
     "bracken.music.dormis": "Arnold Rynux - Dormis",
     "bracken.music.glacium": "Arnold Rynux - Glacium",
     "bracken.music.omnidrome": "Arnold Rynux - Omnidrome",
-    "bracken.music.underdark": "Arnold Rynux - Underdark"
+    "bracken.music.underdark": "Arnold Rynux - Underdark",
+
+    "death.attack.enderling_hydrophobia": "%1$s's wave function collapsed",
+    "death.attack.netherkin_hydrophobia": "%1$s's flame went out",
+    "death.attack.hunter_morph": "%1$s's's stomach couldn't handle the transformation",
+    "death.attack.kill_book": "%1$s succumbed to entropy",
+    "death.attack.kill_book.player": "%1$s succumbed to %2$s's entropy"
 }
