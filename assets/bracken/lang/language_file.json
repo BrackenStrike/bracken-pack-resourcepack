@@ -1073,9 +1073,12 @@
             "You are now a ": "",
             ".": "",
             "Species details can be checked at any time with /trigger bracken.species_info": "",
+            "Species selection has already been made! \nFor info on your species use: /trigger bracken:species_info": "",
+
         "§2__comment_0293": "§c set_home_dimension",
             "Chunks Loading... Teleportation to ": "",
             " will occur in a moment. If you die before setting a spawnpoint, you will return to the overworld!": "",
+
         "§2__comment_0294": "§c omni_powers",
             "Theoretical Blaze": "",
             "Theoretical Creeper": "",
@@ -1085,6 +1088,8 @@
             "Theoretical Snowman": "",
             "Theoretical Tnt": "",
             "Theoretical Warden": "",
+
+            "You do not have the necessary permissions to use this power.": "",
 
 "§2__comment_0295": "§g#################################",
 "§2__comment_0296": "§g # Death Messages #",
