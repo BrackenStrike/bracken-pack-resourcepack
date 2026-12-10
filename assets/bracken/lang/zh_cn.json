@@ -756,8 +756,8 @@
 
         "§2__dialogcomment_0023": "§c Toggles",
             "Toggles ": "切换选项",
-            "Toggle flight": "切换飞行",
-            "Toggle sprinting": "切换疾跑",
+            "Toggle Flight": "切换飞行",
+            "Toggle Sprinting": "切换疾跑",
 
         "§2__dialogcomment_0024": "§c Tp",
             "Teleportation": "传送",
@@ -1364,6 +1364,39 @@
             "Theoretical Tnt": "理论 TNT",
             "Theoretical Warden": "理论监守者",
 
+            "\nAbility book permissions\n": "\n能力之书权限\n",
+
+            "Build permissions\n": "建造权限\n",
+            "Build - Cube\n": "建造 - 立方体\n",
+            "Build - Road North\n": "建造 - 北向道路\n",
+            "Build - Road South\n": "建造 - 南向道路\n",
+            "Build - Road East\n": "建造 - 东向道路\n",
+            "Build - Road West\n": "建造 - 西向道路\n",
+            "Build - Pillar\n": "建造 - 石柱\n",
+            "Build - Cyber Tree\n": "建造 - 赛博树\n",
+            "Build - Pyramid\n": "建造 - 金字塔\n",
+            "Build - End Island\n": "建造 - 末地岛\n",
+            "Build - Single Block\n": "建造 - 单个方块\n",
+            "Build - Sculk Patch\n": "建造 - 幽匿斑块\n",
+            "Build - Debris\n": "建造 - 碎片\n",
+            "Build - Material\n": "建造 - 材料\n",
+
+            "\nSummon permissions\n": "\n召唤权限\n",
+            "Summon - Construct\n": "召唤 - 构造体\n",
+            "Summon - Theoretical Snowman\n": "召唤 - 理论雪人\n",
+            "Summon - Theoretical Blaze\n": "召唤 - 理论烈焰人\n",
+            "Summon - Theoretical Creeper\n": "召唤 - 理论苦力怕\n",
+            "Summon - Theoretical Mount\n": "召唤 - 理论坐骑\n",
+            "Summon - Theoretical Pirate\n": "召唤 - 理论海盗\n",
+            "Summon - Theoretical Ravager\n": "召唤 - 理论劫掠兽\n",
+            "Summon - Theoretical Tnt\n": "召唤 - 理论 TNT\n",
+            "Summon - Theoretical Warden\n": "召唤 - 理论监守者\n",
+            "Summon - Lightning\n": "召唤 - 闪电\n",
+            "Summon - Pulse\n": "召唤 - 脉冲\n",
+            "Summon - Disruptor Beam\n": "召唤 - 干扰光束\n",
+
+            "\nMovement permissions\n": "\n移动权限\n",
+
             "You do not have the necessary permissions to use this power.": "你没有使用此能力所需的权限。",
 
 "§2__comment_0295": "§g#################################",
@@ -1646,10 +1679,10 @@
         "Netherite Sickle": "下界合金镰刀",
         "Netherite Warhammer": "下界合金战锤",
 
-        "Bronze Assarion": "青铜阿萨里昂币",
-        "Bronze Ingot": "青铜锭",
-        "Bronze Lepton": "青铜雷普顿币",
-        "Bronze Quadran": "青铜夸德兰币",
+        "Old World Bronze Assarion": "旧世界青铜阿萨里昂币",
+        "Old World Bronze Ingot": "旧世界青铜锭",
+        "Old World Bronze Lepton": "旧世界青铜雷普顿币",
+        "Old World Bronze Quadran": "旧世界青铜夸德兰币",
         "Old World Bronze Axe": "旧世界青铜斧",
         "Old World Bronze Bludgeon": "旧世界青铜钝器",
         "Old World Bronze Boots": "旧世界青铜靴子",
@@ -1976,12 +2009,6 @@
 "§2__comment_0325": "§g#################################",
 "§2__comment_0326": "§g # Recipe #",
 "§2__comment_0327": "§g#################################",
-
-    "§2__comment_0328": "§c average weapons",
-        "Old World Bronze Assarion": "旧世界青铜阿萨里昂币",
-        "Old World Bronze Ingot": "旧世界青铜锭",
-        "Old World Bronze Lepton": "旧世界青铜雷普顿币",
-        "Old World Bronze Quadran": "旧世界青铜夸德兰币",
 
     "§2__comment_0329": "§c food",
         "Homemade Apple Beverage": "自制苹果饮料",

@@ -756,8 +756,8 @@
 
         "§2__dialogcomment_0023": "§c Toggles",
             "Toggles ": "",
-            "Toggle flight": "",
-            "Toggle sprinting": "",
+            "Toggle Flight": "",
+            "Toggle Sprinting": "",
 
         "§2__dialogcomment_0024": "§c Tp",
             "Teleportation": "",
@@ -1364,6 +1364,39 @@
             "Theoretical Tnt": "",
             "Theoretical Warden": "",
 
+            "\nAbility book permissions\n": "",
+
+            "Build permissions\n": "",
+            "Build - Cube\n": "",
+            "Build - Road North\n": "",
+            "Build - Road South\n": "",
+            "Build - Road East\n": "",
+            "Build - Road West\n": "",
+            "Build - Pillar\n": "",
+            "Build - Cyber Tree\n": "",
+            "Build - Pyramid\n": "",
+            "Build - End Island\n": "",
+            "Build - Single Block\n": "",
+            "Build - Sculk Patch\n": "",
+            "Build - Debris\n": "",
+            "Build - Material\n": "",
+
+            "\nSummon permissions\n": "",
+            "Summon - Construct\n": "",
+            "Summon - Theoretical Snowman\n": "",
+            "Summon - Theoretical Blaze\n": "",
+            "Summon - Theoretical Creeper\n": "",
+            "Summon - Theoretical Mount\n": "",
+            "Summon - Theoretical Pirate\n": "",
+            "Summon - Theoretical Ravager\n": "",
+            "Summon - Theoretical Tnt\n": "",
+            "Summon - Theoretical Warden\n": "",
+            "Summon - Lightning\n": "",
+            "Summon - Pulse\n": "",
+            "Summon - Disruptor Beam\n": "",
+
+            "\nMovement permissions\n": "",
+
             "You do not have the necessary permissions to use this power.": "",
 
 "§2__comment_0295": "§g#################################",
@@ -1646,10 +1679,10 @@
         "Netherite Sickle": "",
         "Netherite Warhammer": "",
 
-        "Bronze Assarion": "",
-        "Bronze Ingot": "",
-        "Bronze Lepton": "",
-        "Bronze Quadran": "",
+        "Old World Bronze Assarion": "",
+        "Old World Bronze Ingot": "",
+        "Old World Bronze Lepton": "",
+        "Old World Bronze Quadran": "",
         "Old World Bronze Axe": "",
         "Old World Bronze Bludgeon": "",
         "Old World Bronze Boots": "",
@@ -1976,12 +2009,6 @@
 "§2__comment_0325": "§g#################################",
 "§2__comment_0326": "§g # Recipe #",
 "§2__comment_0327": "§g#################################",
-
-    "§2__comment_0328": "§c average weapons",
-        "Old World Bronze Assarion": "",
-        "Old World Bronze Ingot": "",
-        "Old World Bronze Lepton": "",
-        "Old World Bronze Quadran": "",
 
     "§2__comment_0329": "§c food",
         "Homemade Apple Beverage": "",
