@@ -655,10 +655,11 @@
             
         "§2__dialogcomment_0009": "§c Hunter",
             "Hunter Details": "猎形者详情",
-            "Metamorphosis: Has the ability to take on the abilities of the first mob it eats": "蜕变：能够获得第一个被其吃掉的生物的能力",
-            "Abilities are reset after drinking milk or honey": "饮用牛奶或蜂蜜后，能力将被重置",
+            "Metamorphosis: Has the ability to absorb the properties of the raw food it eats": "具备吸收所食生食之特性的能力",
             "-Always has the hunger effect": "-始终拥有饥饿效果",
-            "Granted brief hunger and poison effects when first morphed": "首次变形时会短暂获得饥饿和中毒效果",
+            "-Takes damage after morphing": "变形后会受到伤害",
+            "-Head armor slot is always occupied by a morph texture": "头部护甲槽位始终被一种变形纹理所占用",
+            "Begin with the beetroot form equipped": "从备妥甜菜根形态开始",
             
         "§2__dialogcomment_0010": "§c Menu",
             "Bracken Pack Options": "Bracken Pack 选项",

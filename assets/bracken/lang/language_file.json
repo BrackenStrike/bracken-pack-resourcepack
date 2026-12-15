@@ -655,10 +655,11 @@
             
         "§2__dialogcomment_0009": "§c Hunter",
             "Hunter Details": "",
-            "Metamorphosis: Has the ability to take on the abilities of the first mob it eats": "",
-            "Abilities are reset after drinking milk or honey": "",
+            "Metamorphosis: Has the ability to absorb the properties of the raw food it eats": "",
             "-Always has the hunger effect": "",
-            "Granted brief hunger and poison effects when first morphed": "",
+            "-Takes damage after morphing": "",
+            "-Head armor slot is always occupied by a morph texture": "",
+            "Begin with the beetroot form equipped": "",
             
         "§2__dialogcomment_0010": "§c Menu",
             "Bracken Pack Options": "",
