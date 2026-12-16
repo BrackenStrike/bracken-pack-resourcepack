@@ -1,4 +1,21 @@
-{ "model": {
-	"type": "model",
-	"model": "bracken:item/shadows/species/hunter/hunter_sweet_berries"
-}}
+
+
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:display_context",
+        "cases": [
+            {
+                "when": "head",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "bracken:item/shadows/species/hunter/hunter_sweet_berries"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "bracken:item/hunter_dna"
+        }
+    }
+}
