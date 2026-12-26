@@ -1,0 +1,55 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "item/species/other/realmkeeper_base",
+		"particle": "item/species/other/realmkeeper_base"
+	},
+	"elements": [
+		{
+			"name": "horn",
+			"from": [7, 8, -3],
+			"to": [9, 20, -1],
+			"rotation": {"angle": -30, "axis": "x", "origin": [7, 19, -3]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 12], "texture": "#0"},
+				"east": {"uv": [2, 0, 4, 12], "texture": "#0"},
+				"south": {"uv": [4, 0, 6, 12], "texture": "#0"},
+				"west": {"uv": [6, 0, 8, 12], "texture": "#0"},
+				"up": {"uv": [8, 0, 10, 2], "texture": "#0"},
+				"down": {"uv": [8, 2, 10, 4], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"translation": [0, -0.5, -0.5]
+		}
+	},
+	"groups": [
+		{
+			"name": "body",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "head",
+					"origin": [0, 24, 0],
+					"scope": 0,
+					"color": 0,
+					"children": [
+						{
+							"name": "nose",
+							"origin": [0, 26, 0],
+							"scope": 0,
+							"color": 0,
+							"children": []
+						},
+						0
+					]
+				}
+			]
+		}
+	]
+}
