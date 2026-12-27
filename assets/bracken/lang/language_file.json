@@ -601,7 +601,8 @@
             "14 hearts": "",
             "Reduced movement speed, greatly so when in rain or water sources": "",
             "+8 natural armor": "",
-            "+Bonus knockback resistance and knockback melee attacks": "",
+            "+Bonus knockback resistance": "",
+            "+Bonus block interaction range": "",
             "+Bonus step height": "",
             "Gains saturation by standing on redstone blocks": "",
             "-Sinks rapidly in water": "",
@@ -674,7 +675,7 @@
             "+Can hold breath underwater for 25 minutes, increased block breaking speed in water": "",
             "+Permanent night vision and dolphin's grace effects": "",
             "Granted regeneration effect from activated conduits": "",
-            "-Reduced movement speed and increased gravity on land": "",
+            "-Reduced movement speed": "",
             
             
         "§2__dialogcomment_0012": "§c Netherkin",
@@ -690,7 +691,7 @@
             "Outlander Details": "",
             "1.3 blocks tall": "",
             "8 hearts": "",
-            "+Bonus block interaction range": "",
+            "85% Reduced fall damage": "",
             "+Bonus sneak speed": "",
             "+Granted invisiblity effect when sneaking": "",
             "-Weakened and unable to turn invisible in Sanctum dimension": "",
@@ -699,10 +700,10 @@
             "Realmkeeper Details": "",
             
             "6 hearts": "",
-            
-            "+Passively granted 9 seconds of absorption x2 once every 10 seconds": "",
+            "+Bonus attack knockback": "",
+            "+Passively granted 10 seconds of absorption x2 once every 10 seconds": "",
             "+Spreads the effects of eating a notch or golden apple to nearby players": "",
-            "-Loses passive absorption when in dark places or when wearing a helmet": "",
+            "-Loses passive absorption when in dark places": "",
             
         "§2__dialogcomment_0015": "§c Villain",
             "Villain Details": "",
