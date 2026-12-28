@@ -166,7 +166,7 @@
             "Meltdown!": "",
             "Approach the frozen throne to awaken the Viceroy from their slumber": "",
         "§2__comment_0052": "§c water",
-            "Wither Water": "",
+            "Winter Water": "",
             "Submerge yourself into the chilly Glacium waters": "",
         "§2__comment_0053": "§c weapon",
             "Glass Cannon": "",
@@ -643,7 +643,7 @@
             "+4 natural armor": "",
             "+Bonus sweeping melee attacks": "",
             
-            "+Immunity to slowness, poison, wither, hunger, and mining fatigue effects": "",
+            "+Immunity to slowness, poison, wither, hunger, freezing, and mining fatigue effects": "",
             "+Cannot starve": "",
             "-Granted weakness effect in hot biomes or dimensions": "",
             "-Takes extra damage from fire sources": "",

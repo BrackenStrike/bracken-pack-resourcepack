@@ -166,7 +166,7 @@
             "Meltdown!": "融化! ",
             "Approach the frozen throne to awaken the Viceroy from their slumber": "靠近冰封王座, 并把督军从沉睡中唤醒",
         "§2__comment_0052": "§c water",
-            "Wither Water": "凋零之水",
+            "Winter Water": "冬日之水",
             "Submerge yourself into the chilly Glacium waters": "使自己淹没在极寒的冰川之水中",
         "§2__comment_0053": "§c weapon",
             "Glass Cannon": "玻璃大炮",
@@ -643,7 +643,7 @@
             "+4 natural armor": "+4点基础护甲",
             "+Bonus sweeping melee attacks": "+额外横扫攻击",
             
-            "+Immunity to slowness, poison, wither, hunger, and mining fatigue effects": "+免疫缓慢、中毒、凋零、饥饿和挖掘疲劳效果",
+            "+Immunity to slowness, poison, wither, hunger, freezing, and mining fatigue effects": "+免疫缓慢、中毒、凋零、饥饿、冻结和挖掘疲劳效果",
             "+Cannot starve": "+不会因饥饿而死亡",
             "-Granted weakness effect in hot biomes or dimensions": "-在炎热的生物群系或维度中会获得虚弱效果",
             "-Takes extra damage from fire sources": "-受到火焰伤害时会承受额外伤害",
